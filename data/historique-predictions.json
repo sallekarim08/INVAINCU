@@ -28132,7 +28132,12 @@
       "dateMatch": "2026-12-06T16:15:00Z",
       "probabilitePredite": 74.9,
       "dateEnregistrement": "2026-12-06T06:43:53.002Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "3-4",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:32.177Z"
     },
     {
       "id": "1045-invaincues-2026-12-05T19:45:00Z",
@@ -28163,7 +28168,12 @@
       "dateMatch": "2026-12-06T16:15:00Z",
       "probabilitePredite": 84.3,
       "dateEnregistrement": "2026-12-06T06:43:53.003Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "3-4",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:32.177Z"
     },
     {
       "id": "1045-marqueToujours-2026-12-05T19:45:00Z",
@@ -28500,7 +28510,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 75.4,
       "dateEnregistrement": "2026-12-06T06:43:24.500Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-2",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "110-marqueToujours-2026-12-06T14:00:00Z",
@@ -28513,7 +28528,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 90.9,
       "dateEnregistrement": "2026-12-06T06:43:24.501Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-2",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "546-marqueToujours-2026-12-05T19:45:00Z",
@@ -28922,7 +28942,12 @@
       "dateMatch": "2026-12-06T16:30:00Z",
       "probabilitePredite": 75.4,
       "dateEnregistrement": "2026-12-06T06:43:38.700Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "2-5",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:17.912Z"
     },
     {
       "id": "19-invaincues-2026-12-05T17:30:00Z",
@@ -29141,7 +29166,12 @@
       "dateMatch": "2026-12-06T11:15:00Z",
       "probabilitePredite": 55.9,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "1-2",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "1909-marqueToujours-2026-12-06T11:15:00Z",
@@ -29154,7 +29184,12 @@
       "dateMatch": "2026-12-06T11:15:00Z",
       "probabilitePredite": 85,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-2",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "6806-marqueToujours-2026-12-05T17:45:00Z",
@@ -29185,7 +29220,12 @@
       "dateMatch": "2026-12-06T11:15:00Z",
       "probabilitePredite": 75.2,
       "dateEnregistrement": "2026-12-06T06:44:07.272Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-2",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "6806-btts-2026-12-05T17:45:00Z",
@@ -29216,7 +29256,12 @@
       "dateMatch": "2026-12-06T15:30:00Z",
       "probabilitePredite": 68.3,
       "dateEnregistrement": "2026-12-06T06:44:21.490Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:09:00.623Z"
     },
     {
       "id": "9136-btts-2026-12-06T15:30:00Z",
@@ -29229,7 +29274,12 @@
       "dateMatch": "2026-12-06T15:30:00Z",
       "probabilitePredite": 52.6,
       "dateEnregistrement": "2026-12-06T06:44:21.491Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "1-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:09:00.623Z"
     },
     {
       "id": "76-invaincues-2026-12-05T15:00:00Z",
@@ -29295,7 +29345,7 @@
       "domicile": false,
       "dateMatch": "2026-12-06T12:00:00Z",
       "probabilitePredite": 72.2,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -29344,7 +29394,7 @@
       "domicile": false,
       "dateMatch": "2026-12-06T12:00:00Z",
       "probabilitePredite": 80.8,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.812Z",
       "statut": "en_attente"
     },
     {
@@ -29816,7 +29866,12 @@
       "dateMatch": "2026-12-06T17:00:00Z",
       "probabilitePredite": 81.2,
       "dateEnregistrement": "2026-11-29T20:11:45.681Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "4-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "100-invaincues-2026-12-04T19:45:00Z",
@@ -29847,7 +29902,12 @@
       "dateMatch": "2026-12-06T17:00:00Z",
       "probabilitePredite": 52.2,
       "dateEnregistrement": "2026-11-29T20:11:45.682Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "4-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "100-quiMarquent-2026-12-04T19:45:00Z",
@@ -29878,7 +29938,12 @@
       "dateMatch": "2026-12-06T17:00:00Z",
       "probabilitePredite": 68.3,
       "dateEnregistrement": "2026-12-06T06:43:24.500Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "0-4",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "107-marqueToujours-2026-12-06T11:30:00Z",
@@ -29891,7 +29956,12 @@
       "dateMatch": "2026-12-06T11:30:00Z",
       "probabilitePredite": 74.1,
       "dateEnregistrement": "2026-11-29T20:11:45.682Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-2",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "112-marqueToujours-2026-12-06T19:45:00Z",
@@ -29917,7 +29987,12 @@
       "dateMatch": "2026-12-06T17:00:00Z",
       "probabilitePredite": 84.3,
       "dateEnregistrement": "2026-11-29T20:11:45.682Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "4-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "100-marqueToujours-2026-12-04T19:45:00Z",
@@ -29966,7 +30041,12 @@
       "dateMatch": "2026-12-06T14:30:00Z",
       "probabilitePredite": 89.3,
       "dateEnregistrement": "2026-11-29T20:11:59.870Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:17.912Z"
     },
     {
       "id": "17-invaincues-2026-12-05T14:30:00Z",
@@ -30087,7 +30167,12 @@
       "dateMatch": "2026-12-06T14:30:00Z",
       "probabilitePredite": 79.8,
       "dateEnregistrement": "2026-12-06T06:43:38.700Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:17.912Z"
     },
     {
       "id": "17-marqueToujours-2026-12-05T14:30:00Z",
@@ -30198,7 +30283,12 @@
       "dateMatch": "2026-12-06T16:15:00Z",
       "probabilitePredite": 74.1,
       "dateEnregistrement": "2026-12-06T06:43:53.003Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "4-3",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:32.177Z"
     },
     {
       "id": "548-btts-2026-12-05T19:45:00Z",
@@ -30229,7 +30319,12 @@
       "dateMatch": "2026-12-06T16:15:00Z",
       "probabilitePredite": 65.8,
       "dateEnregistrement": "2026-12-06T06:43:53.003Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "4-3",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:32.177Z"
     },
     {
       "id": "682-invaincues-2026-12-05T19:00:00Z",
@@ -30278,7 +30373,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 74.1,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "4-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "673-invaincues-2026-12-06T11:15:00Z",
@@ -30291,7 +30391,12 @@
       "dateMatch": "2026-12-06T11:15:00Z",
       "probabilitePredite": 65.4,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-1",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "666-invaincues-2026-12-06T13:30:00Z",
@@ -30304,7 +30409,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 84.4,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "2-3",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "676-quiMarquent-2026-12-06T13:30:00Z",
@@ -30317,7 +30427,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 46.3,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "0-4",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "673-quiMarquent-2026-12-06T11:15:00Z",
@@ -30330,7 +30445,12 @@
       "dateMatch": "2026-12-06T11:15:00Z",
       "probabilitePredite": 64.2,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-1",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "666-quiMarquent-2026-12-06T13:30:00Z",
@@ -30343,7 +30463,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 72.5,
       "dateEnregistrement": "2026-11-29T20:12:28.497Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-3",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "1920-marqueToujours-2026-12-05T20:00:00Z",
@@ -30410,7 +30535,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 79.8,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "0-4",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "684-marqueToujours-2026-12-05T20:00:00Z",
@@ -30441,7 +30571,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 92.6,
       "dateEnregistrement": "2026-12-06T06:44:07.271Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "4-0",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "673-marqueToujours-2026-12-06T11:15:00Z",
@@ -30454,7 +30589,12 @@
       "dateMatch": "2026-12-06T11:15:00Z",
       "probabilitePredite": 85.8,
       "dateEnregistrement": "2026-12-06T06:44:07.272Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-1",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "666-marqueToujours-2026-12-06T13:30:00Z",
@@ -30467,7 +30607,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 90.5,
       "dateEnregistrement": "2026-12-06T06:44:07.272Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-3",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "682-btts-2026-12-05T19:00:00Z",
@@ -30516,7 +30661,12 @@
       "dateMatch": "2026-12-06T13:30:00Z",
       "probabilitePredite": 71.7,
       "dateEnregistrement": "2026-12-06T06:44:07.272Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "0-4",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "684-btts-2026-12-05T20:00:00Z",
@@ -30547,7 +30697,12 @@
       "dateMatch": "2026-12-06T11:15:00Z",
       "probabilitePredite": 75.2,
       "dateEnregistrement": "2026-12-06T06:44:07.272Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-1",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-06T20:08:46.436Z"
     },
     {
       "id": "5533-invaincues-2026-12-06T15:30:00Z",
@@ -30560,7 +30715,12 @@
       "dateMatch": "2026-12-06T15:30:00Z",
       "probabilitePredite": 75,
       "dateEnregistrement": "2026-12-06T06:44:21.490Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "0-1",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:09:00.623Z"
     },
     {
       "id": "72-marqueToujours-2026-12-05T12:30:00Z",
@@ -30644,7 +30804,7 @@
       "domicile": true,
       "dateMatch": "2026-12-07T20:00:00Z",
       "probabilitePredite": 67.2,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "dateEnregistrement": "2026-12-06T20:07:49.343Z",
       "statut": "en_attente"
     },
     {
@@ -30928,7 +31088,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 41.8,
       "dateEnregistrement": "2026-12-06T06:43:24.500Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-2",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "98-invaincues-2026-12-06T19:45:00Z",
@@ -30940,7 +31105,7 @@
       "domicile": true,
       "dateMatch": "2026-12-06T19:45:00Z",
       "probabilitePredite": 84.2,
-      "dateEnregistrement": "2026-12-06T06:43:24.500Z",
+      "dateEnregistrement": "2026-12-06T20:08:03.774Z",
       "statut": "en_attente"
     },
     {
@@ -30954,7 +31119,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 75.3,
       "dateEnregistrement": "2026-12-06T06:43:24.501Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-2",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:08:03.774Z"
     },
     {
       "id": "98-marqueToujours-2026-12-06T19:45:00Z",
@@ -30966,7 +31136,7 @@
       "domicile": true,
       "dateMatch": "2026-12-06T19:45:00Z",
       "probabilitePredite": 89.5,
-      "dateEnregistrement": "2026-12-06T06:43:24.501Z",
+      "dateEnregistrement": "2026-12-06T20:08:03.775Z",
       "statut": "en_attente"
     },
     {
@@ -31052,7 +31222,12 @@
       "dateMatch": "2026-12-06T16:30:00Z",
       "probabilitePredite": 59.8,
       "dateEnregistrement": "2026-12-06T06:42:55.914Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-1",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:07:35.043Z"
     },
     {
       "id": "322-invaincues-2026-12-05T15:00:00Z",
@@ -31155,7 +31330,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 75.8,
       "dateEnregistrement": "2026-12-06T06:42:55.915Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "0-1",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:07:35.043Z"
     },
     {
       "id": "64-invaincues-2026-12-05T12:30:00Z",
@@ -31186,7 +31366,12 @@
       "dateMatch": "2026-12-06T16:30:00Z",
       "probabilitePredite": 65,
       "dateEnregistrement": "2026-12-06T06:42:55.915Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-1",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:07:35.043Z"
     },
     {
       "id": "322-marqueToujours-2026-12-05T15:00:00Z",
@@ -31271,7 +31456,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 77.7,
       "dateEnregistrement": "2026-12-06T06:42:55.916Z",
-      "statut": "en_attente"
+      "statut": "echoue",
+      "resultatReel": {
+        "score": "0-1",
+        "issue": "D"
+      },
+      "dateResolution": "2026-12-06T20:07:35.043Z"
     },
     {
       "id": "64-marqueToujours-2026-12-05T12:30:00Z",
@@ -31320,7 +31510,12 @@
       "dateMatch": "2026-12-06T16:30:00Z",
       "probabilitePredite": 43.9,
       "dateEnregistrement": "2026-12-06T06:42:55.916Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-1",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:07:35.043Z"
     },
     {
       "id": "354-btts-2026-12-05T15:00:00Z",
@@ -31467,7 +31662,12 @@
       "dateMatch": "2026-12-06T16:30:00Z",
       "probabilitePredite": 69.2,
       "dateEnregistrement": "2026-12-06T06:42:55.914Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-1",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:07:35.044Z"
     },
     {
       "id": "73-marqueToujours-2026-12-06T16:30:00Z",
@@ -31480,7 +31680,12 @@
       "dateMatch": "2026-12-06T16:30:00Z",
       "probabilitePredite": 69.9,
       "dateEnregistrement": "2026-12-06T06:42:55.915Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "1-1",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:07:35.044Z"
     },
     {
       "id": "63-marqueToujours-2026-12-06T14:00:00Z",
@@ -31493,7 +31698,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 68.3,
       "dateEnregistrement": "2026-12-06T06:42:55.916Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-2",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:07:35.044Z"
     },
     {
       "id": "63-btts-2026-12-06T14:00:00Z",
@@ -31506,7 +31716,12 @@
       "dateMatch": "2026-12-06T14:00:00Z",
       "probabilitePredite": 47.2,
       "dateEnregistrement": "2026-12-06T06:42:55.916Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-2",
+        "issue": "N"
+      },
+      "dateResolution": "2026-12-06T20:07:35.044Z"
     },
     {
       "id": "263-invaincues-2026-12-12T13:00:00Z",
@@ -31517,8 +31732,8 @@
       "adversaire": "Levante",
       "domicile": false,
       "dateMatch": "2026-12-12T13:00:00Z",
-      "probabilitePredite": 62.4,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "probabilitePredite": 60.5,
+      "dateEnregistrement": "2026-12-06T20:07:49.343Z",
       "statut": "en_attente"
     },
     {
@@ -31530,8 +31745,8 @@
       "adversaire": "Celta",
       "domicile": true,
       "dateMatch": "2026-12-14T20:00:00Z",
-      "probabilitePredite": 77.6,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "probabilitePredite": 64.7,
+      "dateEnregistrement": "2026-12-06T20:07:49.343Z",
       "statut": "en_attente"
     },
     {
@@ -31544,7 +31759,7 @@
       "domicile": false,
       "dateMatch": "2026-12-12T19:45:00Z",
       "probabilitePredite": 58.8,
-      "dateEnregistrement": "2026-12-06T06:43:24.500Z",
+      "dateEnregistrement": "2026-12-06T20:08:03.774Z",
       "statut": "en_attente"
     },
     {
@@ -31609,7 +31824,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T16:15:00Z",
       "probabilitePredite": 76.2,
-      "dateEnregistrement": "2026-12-06T06:43:53.002Z",
+      "dateEnregistrement": "2026-12-06T20:08:32.177Z",
       "statut": "en_attente"
     },
     {
@@ -31635,7 +31850,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T16:15:00Z",
       "probabilitePredite": 80.8,
-      "dateEnregistrement": "2026-12-06T06:43:53.003Z",
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
       "statut": "en_attente"
     },
     {
@@ -31661,7 +31876,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T13:30:00Z",
       "probabilitePredite": 83.5,
-      "dateEnregistrement": "2026-12-06T06:44:07.271Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -31674,7 +31889,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T13:30:00Z",
       "probabilitePredite": 76.1,
-      "dateEnregistrement": "2026-12-06T06:44:07.272Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -31687,7 +31902,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 80.5,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -31700,7 +31915,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 81.5,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -31712,8 +31927,8 @@
       "adversaire": "Levante",
       "domicile": false,
       "dateMatch": "2026-12-12T13:00:00Z",
-      "probabilitePredite": 42.1,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "probabilitePredite": 44.2,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -31725,8 +31940,8 @@
       "adversaire": "Levante",
       "domicile": false,
       "dateMatch": "2026-12-12T13:00:00Z",
-      "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "probabilitePredite": 78.8,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -31738,8 +31953,8 @@
       "adversaire": "Levante",
       "domicile": false,
       "dateMatch": "2026-12-12T13:00:00Z",
-      "probabilitePredite": 58.1,
-      "dateEnregistrement": "2026-12-06T06:43:10.291Z",
+      "probabilitePredite": 61.4,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -31751,8 +31966,8 @@
       "adversaire": "Hoffenheim",
       "domicile": false,
       "dateMatch": "2026-12-13T16:30:00Z",
-      "probabilitePredite": 78.6,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "probabilitePredite": 77.1,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -31765,7 +31980,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T16:15:00Z",
       "probabilitePredite": 54.1,
-      "dateEnregistrement": "2026-12-06T06:43:53.002Z",
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
       "statut": "en_attente"
     },
     {
@@ -31778,7 +31993,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 47.5,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.812Z",
       "statut": "en_attente"
     },
     {
@@ -31791,7 +32006,7 @@
       "domicile": true,
       "dateMatch": "2026-12-14T20:00:00Z",
       "probabilitePredite": 54.7,
-      "dateEnregistrement": "2026-12-06T06:42:55.914Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.044Z",
       "statut": "en_attente"
     },
     {
@@ -31803,8 +32018,8 @@
       "adversaire": "Sunderland",
       "domicile": false,
       "dateMatch": "2026-12-13T14:00:00Z",
-      "probabilitePredite": 74.8,
-      "dateEnregistrement": "2026-12-06T06:42:55.914Z",
+      "probabilitePredite": 70.6,
+      "dateEnregistrement": "2026-12-06T20:07:35.044Z",
       "statut": "en_attente"
     },
     {
@@ -31816,8 +32031,8 @@
       "adversaire": "Fulham",
       "domicile": false,
       "dateMatch": "2026-12-12T15:00:00Z",
-      "probabilitePredite": 74.3,
-      "dateEnregistrement": "2026-12-06T06:42:55.914Z",
+      "probabilitePredite": 72.6,
+      "dateEnregistrement": "2026-12-06T20:07:35.044Z",
       "statut": "en_attente"
     },
     {
@@ -31830,7 +32045,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T17:30:00Z",
       "probabilitePredite": 59.6,
-      "dateEnregistrement": "2026-12-06T06:42:55.915Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.044Z",
       "statut": "en_attente"
     },
     {
@@ -31843,7 +32058,7 @@
       "domicile": false,
       "dateMatch": "2026-12-13T16:30:00Z",
       "probabilitePredite": 71,
-      "dateEnregistrement": "2026-12-06T06:42:55.915Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31856,7 +32071,7 @@
       "domicile": false,
       "dateMatch": "2026-12-13T16:30:00Z",
       "probabilitePredite": 57.7,
-      "dateEnregistrement": "2026-12-06T06:42:55.915Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31869,7 +32084,7 @@
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
       "probabilitePredite": 44.2,
-      "dateEnregistrement": "2026-12-06T06:42:55.915Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31881,8 +32096,8 @@
       "adversaire": "Tottenham",
       "domicile": true,
       "dateMatch": "2026-12-14T20:00:00Z",
-      "probabilitePredite": 65,
-      "dateEnregistrement": "2026-12-06T06:42:55.915Z",
+      "probabilitePredite": 66.7,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31895,7 +32110,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T19:00:00Z",
       "probabilitePredite": 82.6,
-      "dateEnregistrement": "2026-12-06T06:42:55.915Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31907,8 +32122,8 @@
       "adversaire": "Fulham",
       "domicile": false,
       "dateMatch": "2026-12-12T15:00:00Z",
-      "probabilitePredite": 75.3,
-      "dateEnregistrement": "2026-12-06T06:42:55.915Z",
+      "probabilitePredite": 77.7,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31921,7 +32136,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T17:30:00Z",
       "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-06T06:42:55.916Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31934,7 +32149,7 @@
       "domicile": false,
       "dateMatch": "2026-12-13T16:30:00Z",
       "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-06T06:42:55.916Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31947,7 +32162,7 @@
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
       "probabilitePredite": 79.8,
-      "dateEnregistrement": "2026-12-06T06:42:55.916Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31960,7 +32175,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T19:00:00Z",
       "probabilitePredite": 73.2,
-      "dateEnregistrement": "2026-12-06T06:42:55.916Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
       "statut": "en_attente"
     },
     {
@@ -31973,7 +32188,7 @@
       "domicile": false,
       "dateMatch": "2026-12-13T16:30:00Z",
       "probabilitePredite": 65.3,
-      "dateEnregistrement": "2026-12-06T06:42:55.916Z",
+      "dateEnregistrement": "2026-12-06T20:07:35.046Z",
       "statut": "en_attente"
     },
     {
@@ -31985,8 +32200,8 @@
       "adversaire": "Málaga",
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
-      "probabilitePredite": 83.1,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "probabilitePredite": 83.8,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -31999,7 +32214,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T15:15:00Z",
       "probabilitePredite": 33.3,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -32011,8 +32226,8 @@
       "adversaire": "Málaga",
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
-      "probabilitePredite": 77.1,
-      "dateEnregistrement": "2026-12-06T06:43:10.290Z",
+      "probabilitePredite": 76,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -32024,8 +32239,8 @@
       "adversaire": "Real Betis",
       "domicile": false,
       "dateMatch": "2026-12-12T20:00:00Z",
-      "probabilitePredite": 74.1,
-      "dateEnregistrement": "2026-12-06T06:43:10.291Z",
+      "probabilitePredite": 75.3,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -32037,8 +32252,8 @@
       "adversaire": "Rayo Vallecano",
       "domicile": true,
       "dateMatch": "2026-12-12T15:15:00Z",
-      "probabilitePredite": 77.7,
-      "dateEnregistrement": "2026-12-06T06:43:10.291Z",
+      "probabilitePredite": 76.5,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -32076,8 +32291,8 @@
       "adversaire": "Málaga",
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
-      "probabilitePredite": 93.6,
-      "dateEnregistrement": "2026-12-06T06:43:10.291Z",
+      "probabilitePredite": 94.5,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -32089,8 +32304,8 @@
       "adversaire": "Real Betis",
       "domicile": false,
       "dateMatch": "2026-12-12T20:00:00Z",
-      "probabilitePredite": 63.3,
-      "dateEnregistrement": "2026-12-06T06:43:10.291Z",
+      "probabilitePredite": 64.6,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -32141,8 +32356,8 @@
       "adversaire": "Málaga",
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
-      "probabilitePredite": 67.1,
-      "dateEnregistrement": "2026-12-06T06:43:10.291Z",
+      "probabilitePredite": 65.1,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
       "statut": "en_attente"
     },
     {
@@ -32154,8 +32369,8 @@
       "adversaire": "Torino",
       "domicile": true,
       "dateMatch": "2026-12-13T14:00:00Z",
-      "probabilitePredite": 72.3,
-      "dateEnregistrement": "2026-12-06T06:43:24.500Z",
+      "probabilitePredite": 73.1,
+      "dateEnregistrement": "2026-12-06T20:08:03.774Z",
       "statut": "en_attente"
     },
     {
@@ -32180,8 +32395,8 @@
       "adversaire": "Torino",
       "domicile": true,
       "dateMatch": "2026-12-13T14:00:00Z",
-      "probabilitePredite": 62.7,
-      "dateEnregistrement": "2026-12-06T06:43:24.500Z",
+      "probabilitePredite": 64.2,
+      "dateEnregistrement": "2026-12-06T20:08:03.774Z",
       "statut": "en_attente"
     },
     {
@@ -32194,7 +32409,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T14:00:00Z",
       "probabilitePredite": 87.8,
-      "dateEnregistrement": "2026-12-06T06:43:24.500Z",
+      "dateEnregistrement": "2026-12-06T20:08:03.775Z",
       "statut": "en_attente"
     },
     {
@@ -32206,8 +32421,8 @@
       "adversaire": "Udinese",
       "domicile": false,
       "dateMatch": "2026-12-11T19:45:00Z",
-      "probabilitePredite": 90,
-      "dateEnregistrement": "2026-12-06T06:43:24.500Z",
+      "probabilitePredite": 89.5,
+      "dateEnregistrement": "2026-12-06T20:08:03.775Z",
       "statut": "en_attente"
     },
     {
@@ -32219,8 +32434,8 @@
       "adversaire": "M'gladbach",
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
-      "probabilitePredite": 63.7,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "probabilitePredite": 67,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32232,8 +32447,8 @@
       "adversaire": "Bremen",
       "domicile": false,
       "dateMatch": "2026-12-13T18:30:00Z",
-      "probabilitePredite": 57.7,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "probabilitePredite": 60.1,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32245,8 +32460,8 @@
       "adversaire": "Mainz",
       "domicile": false,
       "dateMatch": "2026-12-13T14:30:00Z",
-      "probabilitePredite": 68.8,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "probabilitePredite": 68.6,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32259,7 +32474,7 @@
       "domicile": false,
       "dateMatch": "2026-12-12T14:30:00Z",
       "probabilitePredite": 61.8,
-      "dateEnregistrement": "2026-12-05T20:07:56.899Z",
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32271,8 +32486,8 @@
       "adversaire": "Bremen",
       "domicile": false,
       "dateMatch": "2026-12-13T18:30:00Z",
-      "probabilitePredite": 55.9,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "probabilitePredite": 57.7,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32285,7 +32500,7 @@
       "domicile": false,
       "dateMatch": "2026-12-12T14:30:00Z",
       "probabilitePredite": 46.3,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32297,8 +32512,8 @@
       "adversaire": "1. FC Köln",
       "domicile": false,
       "dateMatch": "2026-12-12T14:30:00Z",
-      "probabilitePredite": 88.9,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "probabilitePredite": 87.8,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32310,8 +32525,8 @@
       "adversaire": "Freiburg",
       "domicile": true,
       "dateMatch": "2026-12-13T14:30:00Z",
-      "probabilitePredite": 79.8,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "probabilitePredite": 78.8,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32323,8 +32538,8 @@
       "adversaire": "Stuttgart",
       "domicile": false,
       "dateMatch": "2026-12-12T14:30:00Z",
-      "probabilitePredite": 61.3,
-      "dateEnregistrement": "2026-12-05T20:07:56.899Z",
+      "probabilitePredite": 68.3,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32337,7 +32552,7 @@
       "domicile": false,
       "dateMatch": "2026-12-12T17:30:00Z",
       "probabilitePredite": 87.1,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32350,7 +32565,7 @@
       "domicile": false,
       "dateMatch": "2026-12-13T18:30:00Z",
       "probabilitePredite": 85,
-      "dateEnregistrement": "2026-12-06T06:43:38.700Z",
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32362,8 +32577,8 @@
       "adversaire": "Mainz",
       "domicile": false,
       "dateMatch": "2026-12-13T14:30:00Z",
-      "probabilitePredite": 87.8,
-      "dateEnregistrement": "2026-12-06T06:43:38.701Z",
+      "probabilitePredite": 88.4,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32376,7 +32591,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T18:30:00Z",
       "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-05T20:07:56.899Z",
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32388,8 +32603,8 @@
       "adversaire": "Dortmund",
       "domicile": false,
       "dateMatch": "2026-12-12T14:30:00Z",
-      "probabilitePredite": 80.8,
-      "dateEnregistrement": "2026-12-06T06:43:38.701Z",
+      "probabilitePredite": 76.5,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32401,8 +32616,8 @@
       "adversaire": "1. FC Köln",
       "domicile": false,
       "dateMatch": "2026-12-12T14:30:00Z",
-      "probabilitePredite": 67.8,
-      "dateEnregistrement": "2026-12-06T06:43:38.701Z",
+      "probabilitePredite": 68.4,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32414,8 +32629,8 @@
       "adversaire": "Freiburg",
       "domicile": true,
       "dateMatch": "2026-12-13T14:30:00Z",
-      "probabilitePredite": 70.1,
-      "dateEnregistrement": "2026-12-06T06:43:38.701Z",
+      "probabilitePredite": 65.8,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
       "statut": "en_attente"
     },
     {
@@ -32427,8 +32642,8 @@
       "adversaire": "Stuttgart",
       "domicile": false,
       "dateMatch": "2026-12-12T14:30:00Z",
-      "probabilitePredite": 47.3,
-      "dateEnregistrement": "2026-12-05T20:07:56.900Z",
+      "probabilitePredite": 55.8,
+      "dateEnregistrement": "2026-12-06T20:08:17.913Z",
       "statut": "en_attente"
     },
     {
@@ -32441,7 +32656,7 @@
       "domicile": false,
       "dateMatch": "2026-12-12T19:45:00Z",
       "probabilitePredite": 71.9,
-      "dateEnregistrement": "2026-12-06T06:43:53.002Z",
+      "dateEnregistrement": "2026-12-06T20:08:32.177Z",
       "statut": "en_attente"
     },
     {
@@ -32453,8 +32668,8 @@
       "adversaire": "Stade Rennais",
       "domicile": false,
       "dateMatch": "2026-12-13T16:15:00Z",
-      "probabilitePredite": 65.5,
-      "dateEnregistrement": "2026-12-06T06:43:53.002Z",
+      "probabilitePredite": 59.1,
+      "dateEnregistrement": "2026-12-06T20:08:32.177Z",
       "statut": "en_attente"
     },
     {
@@ -32492,8 +32707,8 @@
       "adversaire": "Stade Rennais",
       "domicile": false,
       "dateMatch": "2026-12-13T16:15:00Z",
-      "probabilitePredite": 82.6,
-      "dateEnregistrement": "2026-12-06T06:43:53.003Z",
+      "probabilitePredite": 84.3,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
       "statut": "en_attente"
     },
     {
@@ -32531,8 +32746,8 @@
       "adversaire": "Stade Rennais",
       "domicile": false,
       "dateMatch": "2026-12-13T16:15:00Z",
-      "probabilitePredite": 69.8,
-      "dateEnregistrement": "2026-12-06T06:43:53.003Z",
+      "probabilitePredite": 72.5,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
       "statut": "en_attente"
     },
     {
@@ -32545,7 +32760,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T11:15:00Z",
       "probabilitePredite": 80.7,
-      "dateEnregistrement": "2026-12-06T06:44:07.271Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.436Z",
       "statut": "en_attente"
     },
     {
@@ -32571,7 +32786,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T20:00:00Z",
       "probabilitePredite": 86.7,
-      "dateEnregistrement": "2026-12-06T06:44:07.271Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -32584,7 +32799,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T11:15:00Z",
       "probabilitePredite": 76,
-      "dateEnregistrement": "2026-12-06T06:44:07.271Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -32597,7 +32812,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T13:30:00Z",
       "probabilitePredite": 77.7,
-      "dateEnregistrement": "2026-12-06T06:44:07.271Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -32610,7 +32825,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T11:15:00Z",
       "probabilitePredite": 92.2,
-      "dateEnregistrement": "2026-12-06T06:44:07.271Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -32636,7 +32851,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T15:45:00Z",
       "probabilitePredite": 79.8,
-      "dateEnregistrement": "2026-12-06T06:44:07.271Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -32662,7 +32877,7 @@
       "domicile": true,
       "dateMatch": "2026-12-13T15:45:00Z",
       "probabilitePredite": 64.5,
-      "dateEnregistrement": "2026-12-06T06:44:07.272Z",
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
       "statut": "en_attente"
     },
     {
@@ -32687,8 +32902,8 @@
       "adversaire": "Amadora",
       "domicile": true,
       "dateMatch": "2026-12-13T20:30:00Z",
-      "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "probabilitePredite": 85,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -32701,7 +32916,7 @@
       "domicile": true,
       "dateMatch": "2026-12-14T20:15:00Z",
       "probabilitePredite": 77.7,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -32713,8 +32928,8 @@
       "adversaire": "Amadora",
       "domicile": true,
       "dateMatch": "2026-12-13T20:30:00Z",
-      "probabilitePredite": 64.2,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "probabilitePredite": 62.7,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -32727,7 +32942,7 @@
       "domicile": true,
       "dateMatch": "2026-12-14T20:15:00Z",
       "probabilitePredite": 54.1,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -32739,8 +32954,8 @@
       "adversaire": "Amadora",
       "domicile": true,
       "dateMatch": "2026-12-13T20:30:00Z",
-      "probabilitePredite": 88.9,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "probabilitePredite": 87.8,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -32753,7 +32968,7 @@
       "domicile": true,
       "dateMatch": "2026-12-14T20:15:00Z",
       "probabilitePredite": 85,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -32765,8 +32980,8 @@
       "adversaire": "Estoril Praia",
       "domicile": false,
       "dateMatch": "2026-12-12T15:30:00Z",
-      "probabilitePredite": 85,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "probabilitePredite": 83.5,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -32779,7 +32994,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 69.9,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.810Z",
       "statut": "en_attente"
     },
     {
@@ -32792,7 +33007,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.810Z",
       "statut": "en_attente"
     },
     {
@@ -32805,7 +33020,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32818,7 +33033,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 69.6,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32831,7 +33046,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 71.1,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32844,7 +33059,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32857,7 +33072,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 90.5,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32883,7 +33098,7 @@
       "domicile": true,
       "dateMatch": "2026-12-09T20:00:00Z",
       "probabilitePredite": 83.7,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32896,7 +33111,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 87.1,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32909,7 +33124,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 80.2,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -32922,7 +33137,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 69.2,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.812Z",
       "statut": "en_attente"
     },
     {
@@ -32935,7 +33150,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 59.5,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.812Z",
       "statut": "en_attente"
     },
     {
@@ -32948,7 +33163,7 @@
       "domicile": false,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 70.3,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.812Z",
       "statut": "en_attente"
     },
     {
@@ -33026,7 +33241,7 @@
       "domicile": true,
       "dateMatch": "2026-12-12T19:45:00Z",
       "probabilitePredite": 72.7,
-      "dateEnregistrement": "2026-12-06T06:43:53.003Z",
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
       "statut": "en_attente"
     },
     {
@@ -33039,7 +33254,7 @@
       "domicile": false,
       "dateMatch": "2026-12-14T20:15:00Z",
       "probabilitePredite": 45.1,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -33052,7 +33267,7 @@
       "domicile": false,
       "dateMatch": "2026-12-14T20:15:00Z",
       "probabilitePredite": 61.3,
-      "dateEnregistrement": "2026-12-06T06:44:21.490Z",
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     },
     {
@@ -33065,7 +33280,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 45.1,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.810Z",
       "statut": "en_attente"
     },
     {
@@ -33078,7 +33293,7 @@
       "domicile": true,
       "dateMatch": "2026-12-09T20:00:00Z",
       "probabilitePredite": 77.7,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -33091,7 +33306,7 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 56.8,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.811Z",
       "statut": "en_attente"
     },
     {
@@ -33104,7 +33319,553 @@
       "domicile": true,
       "dateMatch": "2026-12-08T19:45:00Z",
       "probabilitePredite": 69.6,
-      "dateEnregistrement": "2026-12-06T06:44:35.728Z",
+      "dateEnregistrement": "2026-12-06T20:09:14.812Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "57-invaincues-2026-12-13T14:00:00Z",
+      "equipeId": 57,
+      "equipeNom": "Arsenal",
+      "competition": "Premier League",
+      "categorie": "invaincues",
+      "adversaire": "Bournemouth",
+      "domicile": true,
+      "dateMatch": "2026-12-13T14:00:00Z",
+      "probabilitePredite": 58.3,
+      "dateEnregistrement": "2026-12-06T20:07:35.044Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "73-invaincues-2026-12-14T20:00:00Z",
+      "equipeId": 73,
+      "equipeNom": "Tottenham",
+      "competition": "Premier League",
+      "categorie": "invaincues",
+      "adversaire": "Hull City",
+      "domicile": false,
+      "dateMatch": "2026-12-14T20:00:00Z",
+      "probabilitePredite": 73.3,
+      "dateEnregistrement": "2026-12-06T20:07:35.044Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "57-marqueToujours-2026-12-13T14:00:00Z",
+      "equipeId": 57,
+      "equipeNom": "Arsenal",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Bournemouth",
+      "domicile": true,
+      "dateMatch": "2026-12-13T14:00:00Z",
+      "probabilitePredite": 68.3,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "62-marqueToujours-2026-12-13T14:00:00Z",
+      "equipeId": 62,
+      "equipeNom": "Everton",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Brighton Hove",
+      "domicile": false,
+      "dateMatch": "2026-12-13T14:00:00Z",
+      "probabilitePredite": 55.1,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "73-marqueToujours-2026-12-14T20:00:00Z",
+      "equipeId": 73,
+      "equipeNom": "Tottenham",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Hull City",
+      "domicile": false,
+      "dateMatch": "2026-12-14T20:00:00Z",
+      "probabilitePredite": 75.3,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "63-marqueToujours-2026-12-12T15:00:00Z",
+      "equipeId": 63,
+      "equipeNom": "Fulham",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Brentford",
+      "domicile": true,
+      "dateMatch": "2026-12-12T15:00:00Z",
+      "probabilitePredite": 63.2,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "57-btts-2026-12-13T14:00:00Z",
+      "equipeId": 57,
+      "equipeNom": "Arsenal",
+      "competition": "Premier League",
+      "categorie": "btts",
+      "adversaire": "Bournemouth",
+      "domicile": true,
+      "dateMatch": "2026-12-13T14:00:00Z",
+      "probabilitePredite": 42.3,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "62-btts-2026-12-13T14:00:00Z",
+      "equipeId": 62,
+      "equipeNom": "Everton",
+      "competition": "Premier League",
+      "categorie": "btts",
+      "adversaire": "Brighton Hove",
+      "domicile": false,
+      "dateMatch": "2026-12-13T14:00:00Z",
+      "probabilitePredite": 41.6,
+      "dateEnregistrement": "2026-12-06T20:07:35.045Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "63-btts-2026-12-12T15:00:00Z",
+      "equipeId": 63,
+      "equipeNom": "Fulham",
+      "competition": "Premier League",
+      "categorie": "btts",
+      "adversaire": "Brentford",
+      "domicile": true,
+      "dateMatch": "2026-12-12T15:00:00Z",
+      "probabilitePredite": 47.2,
+      "dateEnregistrement": "2026-12-06T20:07:35.046Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5335-invaincues-2026-12-12T20:00:00Z",
+      "equipeId": 5335,
+      "equipeNom": "Santander",
+      "competition": "La Liga",
+      "categorie": "invaincues",
+      "adversaire": "Real Betis",
+      "domicile": false,
+      "dateMatch": "2026-12-12T20:00:00Z",
+      "probabilitePredite": 52,
+      "dateEnregistrement": "2026-12-06T20:07:49.343Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "79-invaincues-2026-12-13T20:00:00Z",
+      "equipeId": 79,
+      "equipeNom": "Osasuna",
+      "competition": "La Liga",
+      "categorie": "invaincues",
+      "adversaire": "Real Madrid",
+      "domicile": false,
+      "dateMatch": "2026-12-13T20:00:00Z",
+      "probabilitePredite": 36.4,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5335-quiMarquent-2026-12-12T20:00:00Z",
+      "equipeId": 5335,
+      "equipeNom": "Santander",
+      "competition": "La Liga",
+      "categorie": "quiMarquent",
+      "adversaire": "Real Betis",
+      "domicile": false,
+      "dateMatch": "2026-12-12T20:00:00Z",
+      "probabilitePredite": 42.1,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "78-marqueToujours-2026-12-13T13:00:00Z",
+      "equipeId": 78,
+      "equipeNom": "Atleti",
+      "competition": "La Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Valencia",
+      "domicile": true,
+      "dateMatch": "2026-12-13T13:00:00Z",
+      "probabilitePredite": 79.8,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "86-marqueToujours-2026-12-13T20:00:00Z",
+      "equipeId": 86,
+      "equipeNom": "Real Madrid",
+      "competition": "La Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Osasuna",
+      "domicile": true,
+      "dateMatch": "2026-12-13T20:00:00Z",
+      "probabilitePredite": 87.8,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "79-marqueToujours-2026-12-13T20:00:00Z",
+      "equipeId": 79,
+      "equipeNom": "Osasuna",
+      "competition": "La Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Real Madrid",
+      "domicile": false,
+      "dateMatch": "2026-12-13T20:00:00Z",
+      "probabilitePredite": 59.3,
+      "dateEnregistrement": "2026-12-06T20:07:49.344Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "102-quiMarquent-2026-12-06T14:00:00Z",
+      "equipeId": 102,
+      "equipeNom": "Atalanta",
+      "competition": "Serie A",
+      "categorie": "quiMarquent",
+      "adversaire": "Lazio",
+      "domicile": false,
+      "dateMatch": "2026-12-06T14:00:00Z",
+      "probabilitePredite": 46.3,
+      "dateEnregistrement": "2026-12-06T20:08:03.774Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "110-quiMarquent-2026-12-06T14:00:00Z",
+      "equipeId": 110,
+      "equipeNom": "Lazio",
+      "competition": "Serie A",
+      "categorie": "quiMarquent",
+      "adversaire": "Atalanta",
+      "domicile": true,
+      "dateMatch": "2026-12-06T14:00:00Z",
+      "probabilitePredite": 71.3,
+      "dateEnregistrement": "2026-12-06T20:08:03.774Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "102-btts-2026-12-06T14:00:00Z",
+      "equipeId": 102,
+      "equipeNom": "Atalanta",
+      "competition": "Serie A",
+      "categorie": "btts",
+      "adversaire": "Lazio",
+      "domicile": false,
+      "dateMatch": "2026-12-06T14:00:00Z",
+      "probabilitePredite": 72.6,
+      "dateEnregistrement": "2026-12-06T20:08:03.775Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "4-marqueToujours-2026-12-12T14:30:00Z",
+      "equipeId": 4,
+      "equipeNom": "Dortmund",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "Augsburg",
+      "domicile": true,
+      "dateMatch": "2026-12-12T14:30:00Z",
+      "probabilitePredite": 81.7,
+      "dateEnregistrement": "2026-12-06T20:08:17.912Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "516-quiMarquent-2026-12-13T19:45:00Z",
+      "equipeId": 516,
+      "equipeNom": "Marseille",
+      "competition": "Ligue 1",
+      "categorie": "quiMarquent",
+      "adversaire": "Olympique Lyon",
+      "domicile": false,
+      "dateMatch": "2026-12-13T19:45:00Z",
+      "probabilitePredite": 57.7,
+      "dateEnregistrement": "2026-12-06T20:08:32.177Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "522-quiMarquent-2026-12-12T19:45:00Z",
+      "equipeId": 522,
+      "equipeNom": "Nice",
+      "competition": "Ligue 1",
+      "categorie": "quiMarquent",
+      "adversaire": "RC Lens",
+      "domicile": true,
+      "dateMatch": "2026-12-12T19:45:00Z",
+      "probabilitePredite": 55.9,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "516-marqueToujours-2026-12-13T19:45:00Z",
+      "equipeId": 516,
+      "equipeNom": "Marseille",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "Olympique Lyon",
+      "domicile": false,
+      "dateMatch": "2026-12-13T19:45:00Z",
+      "probabilitePredite": 80.8,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "512-marqueToujours-2026-12-12T19:45:00Z",
+      "equipeId": 512,
+      "equipeNom": "Brest",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "Troyes",
+      "domicile": true,
+      "dateMatch": "2026-12-12T19:45:00Z",
+      "probabilitePredite": 81.7,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "531-marqueToujours-2026-12-12T19:45:00Z",
+      "equipeId": 531,
+      "equipeNom": "Troyes",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "Brest",
+      "domicile": false,
+      "dateMatch": "2026-12-12T19:45:00Z",
+      "probabilitePredite": 61.3,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "522-marqueToujours-2026-12-12T19:45:00Z",
+      "equipeId": 522,
+      "equipeNom": "Nice",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "RC Lens",
+      "domicile": true,
+      "dateMatch": "2026-12-12T19:45:00Z",
+      "probabilitePredite": 82.6,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "523-marqueToujours-2026-12-13T19:45:00Z",
+      "equipeId": 523,
+      "equipeNom": "Olympique Lyon",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "Marseille",
+      "domicile": true,
+      "dateMatch": "2026-12-13T19:45:00Z",
+      "probabilitePredite": 75.3,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "529-marqueToujours-2026-12-13T16:15:00Z",
+      "equipeId": 529,
+      "equipeNom": "Stade Rennais",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "Monaco",
+      "domicile": true,
+      "dateMatch": "2026-12-13T16:15:00Z",
+      "probabilitePredite": 81.7,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "531-btts-2026-12-12T19:45:00Z",
+      "equipeId": 531,
+      "equipeNom": "Troyes",
+      "competition": "Ligue 1",
+      "categorie": "btts",
+      "adversaire": "Brest",
+      "domicile": false,
+      "dateMatch": "2026-12-12T19:45:00Z",
+      "probabilitePredite": 52.9,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "529-btts-2026-12-13T16:15:00Z",
+      "equipeId": 529,
+      "equipeNom": "Stade Rennais",
+      "competition": "Ligue 1",
+      "categorie": "btts",
+      "adversaire": "Monaco",
+      "domicile": true,
+      "dateMatch": "2026-12-13T16:15:00Z",
+      "probabilitePredite": 72.5,
+      "dateEnregistrement": "2026-12-06T20:08:32.178Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "678-invaincues-2026-12-13T19:00:00Z",
+      "equipeId": 678,
+      "equipeNom": "Ajax",
+      "competition": "Eredivisie",
+      "categorie": "invaincues",
+      "adversaire": "Cambuur",
+      "domicile": true,
+      "dateMatch": "2026-12-13T19:00:00Z",
+      "probabilitePredite": 66.1,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "673-invaincues-2026-12-12T17:45:00Z",
+      "equipeId": 673,
+      "equipeNom": "Heerenveen",
+      "competition": "Eredivisie",
+      "categorie": "invaincues",
+      "adversaire": "Go Ahead",
+      "domicile": true,
+      "dateMatch": "2026-12-12T17:45:00Z",
+      "probabilitePredite": 80,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "673-quiMarquent-2026-12-12T17:45:00Z",
+      "equipeId": 673,
+      "equipeNom": "Heerenveen",
+      "competition": "Eredivisie",
+      "categorie": "quiMarquent",
+      "adversaire": "Go Ahead",
+      "domicile": true,
+      "dateMatch": "2026-12-12T17:45:00Z",
+      "probabilitePredite": 71.3,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "1909-marqueToujours-2026-12-13T19:00:00Z",
+      "equipeId": 1909,
+      "equipeNom": "Cambuur",
+      "competition": "Eredivisie",
+      "categorie": "marqueToujours",
+      "adversaire": "Ajax",
+      "domicile": false,
+      "dateMatch": "2026-12-13T19:00:00Z",
+      "probabilitePredite": 82.6,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "678-marqueToujours-2026-12-13T19:00:00Z",
+      "equipeId": 678,
+      "equipeNom": "Ajax",
+      "competition": "Eredivisie",
+      "categorie": "marqueToujours",
+      "adversaire": "Cambuur",
+      "domicile": true,
+      "dateMatch": "2026-12-13T19:00:00Z",
+      "probabilitePredite": 87.1,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "673-marqueToujours-2026-12-12T17:45:00Z",
+      "equipeId": 673,
+      "equipeNom": "Heerenveen",
+      "competition": "Eredivisie",
+      "categorie": "marqueToujours",
+      "adversaire": "Go Ahead",
+      "domicile": true,
+      "dateMatch": "2026-12-12T17:45:00Z",
+      "probabilitePredite": 90,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "666-marqueToujours-2026-12-20T13:30:00Z",
+      "equipeId": 666,
+      "equipeNom": "Twente",
+      "competition": "Eredivisie",
+      "categorie": "marqueToujours",
+      "adversaire": "Feyenoord",
+      "domicile": false,
+      "dateMatch": "2026-12-20T13:30:00Z",
+      "probabilitePredite": 86.5,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "1909-btts-2026-12-13T19:00:00Z",
+      "equipeId": 1909,
+      "equipeNom": "Cambuur",
+      "competition": "Eredivisie",
+      "categorie": "btts",
+      "adversaire": "Ajax",
+      "domicile": false,
+      "dateMatch": "2026-12-13T19:00:00Z",
+      "probabilitePredite": 72.1,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "673-btts-2026-12-12T17:45:00Z",
+      "equipeId": 673,
+      "equipeNom": "Heerenveen",
+      "competition": "Eredivisie",
+      "categorie": "btts",
+      "adversaire": "Go Ahead",
+      "domicile": true,
+      "dateMatch": "2026-12-12T17:45:00Z",
+      "probabilitePredite": 67.1,
+      "dateEnregistrement": "2026-12-06T20:08:46.437Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "6618-invaincues-2026-12-13T15:30:00Z",
+      "equipeId": 6618,
+      "equipeNom": "Casa Pia",
+      "competition": "Primeira Liga",
+      "categorie": "invaincues",
+      "adversaire": "CD Nacional",
+      "domicile": true,
+      "dateMatch": "2026-12-13T15:30:00Z",
+      "probabilitePredite": 70.9,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "6618-marqueToujours-2026-12-13T15:30:00Z",
+      "equipeId": 6618,
+      "equipeNom": "Casa Pia",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "CD Nacional",
+      "domicile": true,
+      "dateMatch": "2026-12-13T15:30:00Z",
+      "probabilitePredite": 77.7,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "9136-marqueToujours-2026-12-13T20:30:00Z",
+      "equipeId": 9136,
+      "equipeNom": "Amadora",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Porto",
+      "domicile": false,
+      "dateMatch": "2026-12-13T20:30:00Z",
+      "probabilitePredite": 61.3,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "6618-btts-2026-12-13T15:30:00Z",
+      "equipeId": 6618,
+      "equipeNom": "Casa Pia",
+      "competition": "Primeira Liga",
+      "categorie": "btts",
+      "adversaire": "CD Nacional",
+      "domicile": true,
+      "dateMatch": "2026-12-13T15:30:00Z",
+      "probabilitePredite": 54.9,
+      "dateEnregistrement": "2026-12-06T20:09:00.623Z",
       "statut": "en_attente"
     }
   ]
