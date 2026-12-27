@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-26T21:35:21.916Z",
+  "genereLe": "2026-12-27T05:01:41.185Z",
   "serieMin": 3,
   "fenetres": {
     "invaincues": 8,
@@ -3326,6 +3326,62 @@
         "nom": "Gil Vicente",
         "blason": "https://crests.football-data.org/5533.png"
       }
+    },
+    {
+      "date": "2027-01-18T18:45:00Z",
+      "championnat": "Primeira Liga",
+      "domicile": {
+        "id": 5531,
+        "nom": "Famalicão",
+        "blason": "https://crests.football-data.org/5531.png"
+      },
+      "exterieur": {
+        "id": 582,
+        "nom": "Estoril Praia",
+        "blason": "https://crests.football-data.org/582.png"
+      }
+    },
+    {
+      "date": "2027-01-18T19:45:00Z",
+      "championnat": "Serie A",
+      "domicile": {
+        "id": 454,
+        "nom": "Venezia FC",
+        "blason": "https://crests.football-data.org/454.png"
+      },
+      "exterieur": {
+        "id": 470,
+        "nom": "Frosinone",
+        "blason": "https://crests.football-data.org/470.png"
+      }
+    },
+    {
+      "date": "2027-01-18T20:00:00Z",
+      "championnat": "Premier League",
+      "domicile": {
+        "id": 402,
+        "nom": "Brentford",
+        "blason": "https://crests.football-data.org/402.png"
+      },
+      "exterieur": {
+        "id": 397,
+        "nom": "Brighton Hove",
+        "blason": "https://crests.football-data.org/397.png"
+      }
+    },
+    {
+      "date": "2027-01-18T20:45:00Z",
+      "championnat": "Primeira Liga",
+      "domicile": {
+        "id": 712,
+        "nom": "Arouca",
+        "blason": "https://crests.football-data.org/712.png"
+      },
+      "exterieur": {
+        "id": 5543,
+        "nom": "Vitória SC",
+        "blason": "https://crests.football-data.org/5543.png"
+      }
     }
   ],
   "stratege": {
@@ -3587,6 +3643,22 @@
         "probabilite": 73.4
       },
       {
+        "id": 65,
+        "nom": "Man City",
+        "blason": "https://crests.football-data.org/65.png",
+        "competition": "Premier League",
+        "statut": "ok",
+        "adversaire": "Everton",
+        "domicile": false,
+        "date": "2026-12-29T20:15:00Z",
+        "fiabilite": "Calcul normal",
+        "matchsUtilisesEquipe": 8,
+        "matchsUtilisesAdversaire": 8,
+        "lambdaEquipe": 1.88,
+        "lambdaAdversaire": 1.31,
+        "probabilite": 72.8
+      },
+      {
         "id": 673,
         "nom": "Heerenveen",
         "blason": "https://crests.football-data.org/673.png",
@@ -3617,22 +3689,6 @@
         "lambdaEquipe": 1.94,
         "lambdaAdversaire": 1.44,
         "probabilite": 71
-      },
-      {
-        "id": 65,
-        "nom": "Man City",
-        "blason": "https://crests.football-data.org/65.png",
-        "competition": "Premier League",
-        "statut": "ok",
-        "adversaire": "Everton",
-        "domicile": false,
-        "date": "2026-12-29T20:15:00Z",
-        "fiabilite": "Calcul normal",
-        "matchsUtilisesEquipe": 8,
-        "matchsUtilisesAdversaire": 8,
-        "lambdaEquipe": 1.75,
-        "lambdaAdversaire": 1.31,
-        "probabilite": 70.9
       },
       {
         "id": 516,
@@ -4234,6 +4290,21 @@
         "matchsUtilisesAdversaire": 8,
         "lambda": 1.94,
         "probabilite": 57.7
+      },
+      {
+        "id": 65,
+        "nom": "Man City",
+        "blason": "https://crests.football-data.org/65.png",
+        "competition": "Premier League",
+        "statut": "ok",
+        "adversaire": "Everton",
+        "domicile": false,
+        "date": "2026-12-29T20:15:00Z",
+        "fiabilite": "Calcul normal",
+        "matchsUtilisesEquipe": 8,
+        "matchsUtilisesAdversaire": 8,
+        "lambda": 1.88,
+        "probabilite": 55.9
       },
       {
         "id": 524,
@@ -4898,21 +4969,6 @@
         "probabilite": 83.5
       },
       {
-        "id": 65,
-        "nom": "Man City",
-        "blason": "https://crests.football-data.org/65.png",
-        "competition": "Premier League",
-        "statut": "ok",
-        "adversaire": "Everton",
-        "domicile": false,
-        "date": "2026-12-29T20:15:00Z",
-        "fiabilite": "Calcul normal",
-        "matchsUtilisesEquipe": 10,
-        "matchsUtilisesAdversaire": 10,
-        "lambda": 1.7,
-        "probabilite": 81.7
-      },
-      {
         "id": 263,
         "nom": "Alavés",
         "blason": "https://crests.football-data.org/263.png",
@@ -4986,6 +5042,21 @@
         "matchsUtilisesAdversaire": 10,
         "lambda": 1.7,
         "probabilite": 81.7
+      },
+      {
+        "id": 65,
+        "nom": "Man City",
+        "blason": "https://crests.football-data.org/65.png",
+        "competition": "Premier League",
+        "statut": "ok",
+        "adversaire": "Everton",
+        "domicile": false,
+        "date": "2026-12-29T20:15:00Z",
+        "fiabilite": "Calcul normal",
+        "matchsUtilisesEquipe": 10,
+        "matchsUtilisesAdversaire": 10,
+        "lambda": 1.65,
+        "probabilite": 80.8
       },
       {
         "id": 58,
@@ -5106,6 +5177,21 @@
         "matchsUtilisesAdversaire": 10,
         "lambda": 1.5,
         "probabilite": 77.7
+      },
+      {
+        "id": 67,
+        "nom": "Newcastle",
+        "blason": "https://crests.football-data.org/67.png",
+        "competition": "Premier League",
+        "statut": "ok",
+        "adversaire": "Nottingham",
+        "domicile": true,
+        "date": "2026-12-30T19:30:00Z",
+        "fiabilite": "Calcul normal",
+        "matchsUtilisesEquipe": 10,
+        "matchsUtilisesAdversaire": 10,
+        "lambda": 1.45,
+        "probabilite": 76.5
       },
       {
         "id": 109,
@@ -5935,6 +6021,22 @@
         "probabilite": 62.3
       },
       {
+        "id": 65,
+        "nom": "Man City",
+        "blason": "https://crests.football-data.org/65.png",
+        "competition": "Premier League",
+        "statut": "ok",
+        "adversaire": "Everton",
+        "domicile": false,
+        "date": "2026-12-29T20:15:00Z",
+        "fiabilite": "Calcul normal",
+        "matchsUtilisesEquipe": 8,
+        "matchsUtilisesAdversaire": 8,
+        "lambdaEquipe": 1.88,
+        "lambdaAdversaire": 1.31,
+        "probabilite": 61.9
+      },
+      {
         "id": 7,
         "nom": "HSV",
         "blason": "https://crests.football-data.org/7.png",
@@ -5949,22 +6051,6 @@
         "lambdaEquipe": 1.19,
         "lambdaAdversaire": 2.13,
         "probabilite": 61.2
-      },
-      {
-        "id": 65,
-        "nom": "Man City",
-        "blason": "https://crests.football-data.org/65.png",
-        "competition": "Premier League",
-        "statut": "ok",
-        "adversaire": "Everton",
-        "domicile": false,
-        "date": "2026-12-29T20:15:00Z",
-        "fiabilite": "Calcul normal",
-        "matchsUtilisesEquipe": 8,
-        "matchsUtilisesAdversaire": 8,
-        "lambdaEquipe": 1.75,
-        "lambdaAdversaire": 1.31,
-        "probabilite": 60.4
       },
       {
         "id": 5531,
@@ -6265,15 +6351,15 @@
   },
   "fiabilite": {
     "global": {
-      "total": 2174,
-      "reussies": 1509,
+      "total": 2177,
+      "reussies": 1512,
       "echouees": 665,
-      "tauxReussite": 69.4
+      "tauxReussite": 69.5
     },
     "parCategorie": {
       "invaincues": {
-        "total": 584,
-        "reussies": 415,
+        "total": 585,
+        "reussies": 416,
         "echouees": 169,
         "tauxReussite": 71.1
       },
@@ -6284,16 +6370,16 @@
         "tauxReussite": 58.9
       },
       "marqueToujours": {
-        "total": 931,
-        "reussies": 726,
+        "total": 932,
+        "reussies": 727,
         "echouees": 205,
         "tauxReussite": 78
       },
       "btts": {
-        "total": 418,
-        "reussies": 226,
+        "total": 419,
+        "reussies": 227,
         "echouees": 192,
-        "tauxReussite": 54.1
+        "tauxReussite": 54.2
       }
     }
   },
@@ -6303,12 +6389,12 @@
         "tranche": "50–59 %",
         "min": 50,
         "max": 59,
-        "total": 260,
-        "validees": 133,
+        "total": 262,
+        "validees": 135,
         "nonValidees": 127,
-        "tauxReussiteReel": 51.2,
+        "tauxReussiteReel": 51.5,
         "probabiliteMoyenneAnnoncee": 54.9,
-        "ecart": -3.7,
+        "ecart": -3.3,
         "diagnostic": null,
         "echantillonSuffisant": true
       },
@@ -6393,80 +6479,41 @@
     }
   },
   "performance": {
-    "total": 2411,
-    "enAttente": 202,
+    "total": 2413,
+    "enAttente": 201,
     "nonEvaluables": 35,
     "aujourdhui": {
+      "total": 3,
+      "reussies": 3,
+      "echouees": 0,
+      "tauxReussite": 100
+    },
+    "hier": {
       "total": 42,
       "reussies": 29,
       "echouees": 13,
       "tauxReussite": 69
     },
-    "hier": {
-      "total": 0,
-      "reussies": 0,
-      "echouees": 0,
-      "tauxReussite": null
-    },
     "sept_jours": {
-      "total": 142,
-      "reussies": 105,
-      "echouees": 37,
-      "tauxReussite": 73.9
+      "total": 130,
+      "reussies": 99,
+      "echouees": 31,
+      "tauxReussite": 76.2
     },
     "trente_jours": {
-      "total": 809,
-      "reussies": 579,
+      "total": 812,
+      "reussies": 582,
       "echouees": 230,
-      "tauxReussite": 71.6
+      "tauxReussite": 71.7
     },
     "historique_complet": {
-      "total": 2174,
-      "reussies": 1509,
+      "total": 2177,
+      "reussies": 1512,
       "echouees": 665,
-      "tauxReussite": 69.4
+      "tauxReussite": 69.5
     }
   },
   "historiquePredictions": [
-    {
-      "id": "340-btts-2026-12-29T20:15:00Z",
-      "equipeId": 340,
-      "equipeNom": "Southampton",
-      "competition": "Championship",
-      "categorie": "btts",
-      "adversaire": "West Ham",
-      "domicile": true,
-      "dateMatch": "2026-12-29T20:15:00Z",
-      "probabilitePredite": 50.5,
-      "dateEnregistrement": "2026-12-26T21:35:00.530Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "72-btts-2026-12-29T19:45:00Z",
-      "equipeId": 72,
-      "equipeNom": "Swansea",
-      "competition": "Championship",
-      "categorie": "btts",
-      "adversaire": "QPR",
-      "domicile": true,
-      "dateMatch": "2026-12-29T19:45:00Z",
-      "probabilitePredite": 55.4,
-      "dateEnregistrement": "2026-12-26T21:35:00.530Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "69-btts-2026-12-29T19:45:00Z",
-      "equipeId": 69,
-      "equipeNom": "QPR",
-      "competition": "Championship",
-      "categorie": "btts",
-      "adversaire": "Swansea",
-      "domicile": false,
-      "dateMatch": "2026-12-29T19:45:00Z",
-      "probabilitePredite": 55.4,
-      "dateEnregistrement": "2026-12-26T21:35:00.530Z",
-      "statut": "en_attente"
-    },
     {
       "id": "1081-btts-2026-12-29T19:45:00Z",
       "equipeId": 1081,
@@ -6477,7 +6524,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 43.4,
-      "dateEnregistrement": "2026-12-26T21:35:00.530Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.328Z",
       "statut": "en_attente"
     },
     {
@@ -6490,7 +6537,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 63.8,
-      "dateEnregistrement": "2026-12-26T21:35:00.530Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.328Z",
       "statut": "en_attente"
     },
     {
@@ -6503,7 +6550,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 72.7,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6516,7 +6563,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 64.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6529,7 +6576,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 61.5,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6542,7 +6589,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 53.2,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6555,7 +6602,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 68.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6568,7 +6615,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 68,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6581,7 +6628,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 64.7,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6594,7 +6641,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T20:15:00Z",
       "probabilitePredite": 69.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6607,7 +6654,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 37.8,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6620,7 +6667,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 83.5,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6633,7 +6680,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 80.8,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6646,7 +6693,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 68.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6659,7 +6706,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 65,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6672,7 +6719,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T20:15:00Z",
       "probabilitePredite": 69.9,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6685,7 +6732,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 75.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6698,7 +6745,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 65,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6711,7 +6758,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 75.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6724,7 +6771,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 85,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6737,7 +6784,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 61.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6750,7 +6797,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T20:15:00Z",
       "probabilitePredite": 75.3,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6763,7 +6810,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 69.9,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6776,7 +6823,7 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 63.8,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6789,7 +6836,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 54.6,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6802,20 +6849,46 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:45:00Z",
       "probabilitePredite": 54.6,
-      "dateEnregistrement": "2026-12-26T21:35:00.529Z",
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
-      "id": "712-marqueToujours-2026-12-28T18:45:00Z",
-      "equipeId": 712,
-      "equipeNom": "Arouca",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Gil Vicente",
+      "id": "340-btts-2026-12-29T20:15:00Z",
+      "equipeId": 340,
+      "equipeNom": "Southampton",
+      "competition": "Championship",
+      "categorie": "btts",
+      "adversaire": "West Ham",
+      "domicile": true,
+      "dateMatch": "2026-12-29T20:15:00Z",
+      "probabilitePredite": 50.5,
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "72-btts-2026-12-29T19:45:00Z",
+      "equipeId": 72,
+      "equipeNom": "Swansea",
+      "competition": "Championship",
+      "categorie": "btts",
+      "adversaire": "QPR",
+      "domicile": true,
+      "dateMatch": "2026-12-29T19:45:00Z",
+      "probabilitePredite": 55.4,
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "69-btts-2026-12-29T19:45:00Z",
+      "equipeId": 69,
+      "equipeNom": "QPR",
+      "competition": "Championship",
+      "categorie": "btts",
+      "adversaire": "Swansea",
       "domicile": false,
-      "dateMatch": "2026-12-28T18:45:00Z",
-      "probabilitePredite": 63.2,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateMatch": "2026-12-29T19:45:00Z",
+      "probabilitePredite": 55.4,
+      "dateEnregistrement": "2026-12-27T05:01:20.327Z",
       "statut": "en_attente"
     },
     {
@@ -6828,33 +6901,7 @@
       "domicile": false,
       "dateMatch": "2026-12-28T18:45:00Z",
       "probabilitePredite": 38.5,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5575-marqueToujours-2026-12-28T18:00:00Z",
-      "equipeId": 5575,
-      "equipeNom": "Marítimo",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Braga",
-      "domicile": true,
-      "dateMatch": "2026-12-28T18:00:00Z",
-      "probabilitePredite": 66.7,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "9136-marqueToujours-2026-12-27T15:30:00Z",
-      "equipeId": 9136,
-      "equipeNom": "Amadora",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Santa Clara",
-      "domicile": false,
-      "dateMatch": "2026-12-27T15:30:00Z",
-      "probabilitePredite": 65,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.028Z",
       "statut": "en_attente"
     },
     {
@@ -6867,20 +6914,7 @@
       "domicile": true,
       "dateMatch": "2026-12-28T18:00:00Z",
       "probabilitePredite": 58.4,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "583-marqueToujours-2027-01-03T15:30:00Z",
-      "equipeId": 583,
-      "equipeNom": "Moreirense",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Acad. Viseu",
-      "domicile": true,
-      "dateMatch": "2027-01-03T15:30:00Z",
-      "probabilitePredite": 75.3,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.028Z",
       "statut": "en_attente"
     },
     {
@@ -6893,111 +6927,7 @@
       "domicile": true,
       "dateMatch": "2027-01-03T15:30:00Z",
       "probabilitePredite": 59.2,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "503-quiMarquent-2026-12-28T20:45:00Z",
-      "equipeId": 503,
-      "equipeNom": "Porto",
-      "competition": "Primeira Liga",
-      "categorie": "quiMarquent",
-      "adversaire": "CD Nacional",
-      "domicile": true,
-      "dateMatch": "2026-12-28T20:45:00Z",
-      "probabilitePredite": 55.9,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "496-quiMarquent-2027-01-03T20:30:00Z",
-      "equipeId": 496,
-      "equipeNom": "Rio Ave",
-      "competition": "Primeira Liga",
-      "categorie": "quiMarquent",
-      "adversaire": "Vitória SC",
-      "domicile": false,
-      "dateMatch": "2027-01-03T20:30:00Z",
-      "probabilitePredite": 28.7,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "1903-quiMarquent-2026-12-29T20:45:00Z",
-      "equipeId": 1903,
-      "equipeNom": "SL Benfica",
-      "competition": "Primeira Liga",
-      "categorie": "quiMarquent",
-      "adversaire": "Sporting CP",
-      "domicile": true,
-      "dateMatch": "2026-12-29T20:45:00Z",
-      "probabilitePredite": 59.4,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5531-marqueToujours-2026-12-29T18:45:00Z",
-      "equipeId": 5531,
-      "equipeNom": "Famalicão",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Casa Pia",
-      "domicile": false,
-      "dateMatch": "2026-12-29T18:45:00Z",
-      "probabilitePredite": 80.8,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "503-marqueToujours-2026-12-28T20:45:00Z",
-      "equipeId": 503,
-      "equipeNom": "Porto",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "CD Nacional",
-      "domicile": true,
-      "dateMatch": "2026-12-28T20:45:00Z",
-      "probabilitePredite": 88.9,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "496-marqueToujours-2027-01-03T20:30:00Z",
-      "equipeId": 496,
-      "equipeNom": "Rio Ave",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Vitória SC",
-      "domicile": false,
-      "dateMatch": "2027-01-03T20:30:00Z",
-      "probabilitePredite": 68.3,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "1903-marqueToujours-2026-12-29T20:45:00Z",
-      "equipeId": 1903,
-      "equipeNom": "SL Benfica",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Sporting CP",
-      "domicile": true,
-      "dateMatch": "2026-12-29T20:45:00Z",
-      "probabilitePredite": 85.8,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5531-btts-2026-12-29T18:45:00Z",
-      "equipeId": 5531,
-      "equipeNom": "Famalicão",
-      "competition": "Primeira Liga",
-      "categorie": "btts",
-      "adversaire": "Casa Pia",
-      "domicile": false,
-      "dateMatch": "2026-12-29T18:45:00Z",
-      "probabilitePredite": 60.3,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.028Z",
       "statut": "en_attente"
     },
     {
@@ -7010,7 +6940,7 @@
       "domicile": true,
       "dateMatch": "2026-12-28T20:45:00Z",
       "probabilitePredite": 55.4,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.028Z",
       "statut": "en_attente"
     },
     {
@@ -7023,33 +6953,7 @@
       "domicile": false,
       "dateMatch": "2027-01-03T20:30:00Z",
       "probabilitePredite": 53.3,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5613-marqueToujours-2026-12-28T18:00:00Z",
-      "equipeId": 5613,
-      "equipeNom": "Braga",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Marítimo",
-      "domicile": false,
-      "dateMatch": "2026-12-28T18:00:00Z",
-      "probabilitePredite": 85.8,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5527-marqueToujours-2027-01-03T15:30:00Z",
-      "equipeId": 5527,
-      "equipeNom": "Acad. Viseu",
-      "competition": "Primeira Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Moreirense",
-      "domicile": false,
-      "dateMatch": "2027-01-03T15:30:00Z",
-      "probabilitePredite": 77.7,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.028Z",
       "statut": "en_attente"
     },
     {
@@ -7062,7 +6966,7 @@
       "domicile": false,
       "dateMatch": "2026-12-28T18:00:00Z",
       "probabilitePredite": 58.4,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.028Z",
       "statut": "en_attente"
     },
     {
@@ -7075,46 +6979,20 @@
       "domicile": false,
       "dateMatch": "2027-01-03T15:30:00Z",
       "probabilitePredite": 59.2,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.028Z",
       "statut": "en_attente"
     },
     {
-      "id": "498-quiMarquent-2026-12-29T20:45:00Z",
-      "equipeId": 498,
-      "equipeNom": "Sporting CP",
-      "competition": "Primeira Liga",
-      "categorie": "quiMarquent",
-      "adversaire": "SL Benfica",
-      "domicile": false,
-      "dateMatch": "2026-12-29T20:45:00Z",
-      "probabilitePredite": 44.2,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5613-quiMarquent-2026-12-28T18:00:00Z",
-      "equipeId": 5613,
-      "equipeNom": "Braga",
-      "competition": "Primeira Liga",
-      "categorie": "quiMarquent",
-      "adversaire": "Marítimo",
-      "domicile": false,
-      "dateMatch": "2026-12-28T18:00:00Z",
-      "probabilitePredite": 59.4,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "498-marqueToujours-2026-12-29T20:45:00Z",
-      "equipeId": 498,
-      "equipeNom": "Sporting CP",
+      "id": "712-marqueToujours-2026-12-28T18:45:00Z",
+      "equipeId": 712,
+      "equipeNom": "Arouca",
       "competition": "Primeira Liga",
       "categorie": "marqueToujours",
-      "adversaire": "SL Benfica",
+      "adversaire": "Gil Vicente",
       "domicile": false,
-      "dateMatch": "2026-12-29T20:45:00Z",
-      "probabilitePredite": 78.8,
-      "dateEnregistrement": "2026-12-26T21:34:46.426Z",
+      "dateMatch": "2026-12-28T18:45:00Z",
+      "probabilitePredite": 63.2,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
       "statut": "en_attente"
     },
     {
@@ -7127,7 +7005,46 @@
       "domicile": true,
       "dateMatch": "2027-01-03T20:30:00Z",
       "probabilitePredite": 75.9,
-      "dateEnregistrement": "2026-12-26T21:34:46.425Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5575-marqueToujours-2026-12-28T18:00:00Z",
+      "equipeId": 5575,
+      "equipeNom": "Marítimo",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Braga",
+      "domicile": true,
+      "dateMatch": "2026-12-28T18:00:00Z",
+      "probabilitePredite": 66.7,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "9136-marqueToujours-2026-12-27T15:30:00Z",
+      "equipeId": 9136,
+      "equipeNom": "Amadora",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Santa Clara",
+      "domicile": false,
+      "dateMatch": "2026-12-27T15:30:00Z",
+      "probabilitePredite": 65,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "583-marqueToujours-2027-01-03T15:30:00Z",
+      "equipeId": 583,
+      "equipeNom": "Moreirense",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Acad. Viseu",
+      "domicile": true,
+      "dateMatch": "2027-01-03T15:30:00Z",
+      "probabilitePredite": 75.3,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
       "statut": "en_attente"
     },
     {
@@ -7140,7 +7057,7 @@
       "domicile": true,
       "dateMatch": "2026-12-28T20:45:00Z",
       "probabilitePredite": 78.5,
-      "dateEnregistrement": "2026-12-26T21:34:46.425Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
       "statut": "en_attente"
     },
     {
@@ -7153,7 +7070,7 @@
       "domicile": true,
       "dateMatch": "2026-12-29T20:45:00Z",
       "probabilitePredite": 70.5,
-      "dateEnregistrement": "2026-12-26T21:34:46.425Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
       "statut": "en_attente"
     },
     {
@@ -7166,7 +7083,137 @@
       "domicile": false,
       "dateMatch": "2026-12-29T18:45:00Z",
       "probabilitePredite": 42.1,
-      "dateEnregistrement": "2026-12-26T21:34:46.425Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "503-quiMarquent-2026-12-28T20:45:00Z",
+      "equipeId": 503,
+      "equipeNom": "Porto",
+      "competition": "Primeira Liga",
+      "categorie": "quiMarquent",
+      "adversaire": "CD Nacional",
+      "domicile": true,
+      "dateMatch": "2026-12-28T20:45:00Z",
+      "probabilitePredite": 55.9,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "496-quiMarquent-2027-01-03T20:30:00Z",
+      "equipeId": 496,
+      "equipeNom": "Rio Ave",
+      "competition": "Primeira Liga",
+      "categorie": "quiMarquent",
+      "adversaire": "Vitória SC",
+      "domicile": false,
+      "dateMatch": "2027-01-03T20:30:00Z",
+      "probabilitePredite": 28.7,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "1903-quiMarquent-2026-12-29T20:45:00Z",
+      "equipeId": 1903,
+      "equipeNom": "SL Benfica",
+      "competition": "Primeira Liga",
+      "categorie": "quiMarquent",
+      "adversaire": "Sporting CP",
+      "domicile": true,
+      "dateMatch": "2026-12-29T20:45:00Z",
+      "probabilitePredite": 59.4,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5531-marqueToujours-2026-12-29T18:45:00Z",
+      "equipeId": 5531,
+      "equipeNom": "Famalicão",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Casa Pia",
+      "domicile": false,
+      "dateMatch": "2026-12-29T18:45:00Z",
+      "probabilitePredite": 80.8,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "503-marqueToujours-2026-12-28T20:45:00Z",
+      "equipeId": 503,
+      "equipeNom": "Porto",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "CD Nacional",
+      "domicile": true,
+      "dateMatch": "2026-12-28T20:45:00Z",
+      "probabilitePredite": 88.9,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "496-marqueToujours-2027-01-03T20:30:00Z",
+      "equipeId": 496,
+      "equipeNom": "Rio Ave",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Vitória SC",
+      "domicile": false,
+      "dateMatch": "2027-01-03T20:30:00Z",
+      "probabilitePredite": 68.3,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "1903-marqueToujours-2026-12-29T20:45:00Z",
+      "equipeId": 1903,
+      "equipeNom": "SL Benfica",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Sporting CP",
+      "domicile": true,
+      "dateMatch": "2026-12-29T20:45:00Z",
+      "probabilitePredite": 85.8,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5531-btts-2026-12-29T18:45:00Z",
+      "equipeId": 5531,
+      "equipeNom": "Famalicão",
+      "competition": "Primeira Liga",
+      "categorie": "btts",
+      "adversaire": "Casa Pia",
+      "domicile": false,
+      "dateMatch": "2026-12-29T18:45:00Z",
+      "probabilitePredite": 60.3,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5613-marqueToujours-2026-12-28T18:00:00Z",
+      "equipeId": 5613,
+      "equipeNom": "Braga",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Marítimo",
+      "domicile": false,
+      "dateMatch": "2026-12-28T18:00:00Z",
+      "probabilitePredite": 85.8,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5527-marqueToujours-2027-01-03T15:30:00Z",
+      "equipeId": 5527,
+      "equipeNom": "Acad. Viseu",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Moreirense",
+      "domicile": false,
+      "dateMatch": "2027-01-03T15:30:00Z",
+      "probabilitePredite": 77.7,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
       "statut": "en_attente"
     },
     {
@@ -7179,7 +7226,46 @@
       "domicile": false,
       "dateMatch": "2026-12-29T20:45:00Z",
       "probabilitePredite": 50.6,
-      "dateEnregistrement": "2026-12-26T21:34:46.425Z",
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "498-quiMarquent-2026-12-29T20:45:00Z",
+      "equipeId": 498,
+      "equipeNom": "Sporting CP",
+      "competition": "Primeira Liga",
+      "categorie": "quiMarquent",
+      "adversaire": "SL Benfica",
+      "domicile": false,
+      "dateMatch": "2026-12-29T20:45:00Z",
+      "probabilitePredite": 44.2,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5613-quiMarquent-2026-12-28T18:00:00Z",
+      "equipeId": 5613,
+      "equipeNom": "Braga",
+      "competition": "Primeira Liga",
+      "categorie": "quiMarquent",
+      "adversaire": "Marítimo",
+      "domicile": false,
+      "dateMatch": "2026-12-28T18:00:00Z",
+      "probabilitePredite": 59.4,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "498-marqueToujours-2026-12-29T20:45:00Z",
+      "equipeId": 498,
+      "equipeNom": "Sporting CP",
+      "competition": "Primeira Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "SL Benfica",
+      "domicile": false,
+      "dateMatch": "2026-12-29T20:45:00Z",
+      "probabilitePredite": 78.8,
+      "dateEnregistrement": "2026-12-27T05:01:06.027Z",
       "statut": "en_attente"
     },
     {
@@ -7192,7 +7278,7 @@
       "domicile": false,
       "dateMatch": "2027-01-10T13:30:00Z",
       "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7205,7 +7291,7 @@
       "domicile": false,
       "dateMatch": "2027-01-09T15:30:00Z",
       "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7218,7 +7304,7 @@
       "domicile": false,
       "dateMatch": "2027-01-09T20:00:00Z",
       "probabilitePredite": 72.4,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7231,7 +7317,7 @@
       "domicile": true,
       "dateMatch": "2027-01-10T11:15:00Z",
       "probabilitePredite": 59.3,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7244,7 +7330,7 @@
       "domicile": true,
       "dateMatch": "2027-01-10T15:45:00Z",
       "probabilitePredite": 68.3,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7257,7 +7343,7 @@
       "domicile": false,
       "dateMatch": "2027-01-09T19:00:00Z",
       "probabilitePredite": 89.8,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7270,7 +7356,7 @@
       "domicile": false,
       "dateMatch": "2027-01-10T11:15:00Z",
       "probabilitePredite": 83.5,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7283,7 +7369,7 @@
       "domicile": true,
       "dateMatch": "2027-01-10T11:15:00Z",
       "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7296,7 +7382,7 @@
       "domicile": true,
       "dateMatch": "2027-01-10T15:45:00Z",
       "probabilitePredite": 90.9,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7309,7 +7395,7 @@
       "domicile": true,
       "dateMatch": "2027-01-08T19:00:00Z",
       "probabilitePredite": 85,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7322,7 +7408,7 @@
       "domicile": false,
       "dateMatch": "2027-01-10T11:15:00Z",
       "probabilitePredite": 70.8,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7335,7 +7421,7 @@
       "domicile": true,
       "dateMatch": "2027-01-10T15:45:00Z",
       "probabilitePredite": 71.8,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7348,7 +7434,7 @@
       "domicile": false,
       "dateMatch": "2027-01-10T13:30:00Z",
       "probabilitePredite": 84.1,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7361,72 +7447,7 @@
       "domicile": false,
       "dateMatch": "2027-01-10T13:30:00Z",
       "probabilitePredite": 93.9,
-      "dateEnregistrement": "2026-12-26T21:34:32.370Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "524-marqueToujours-2027-01-03T19:45:00Z",
-      "equipeId": 524,
-      "equipeNom": "PSG",
-      "competition": "Ligue 1",
-      "categorie": "marqueToujours",
-      "adversaire": "RC Lens",
-      "domicile": false,
-      "dateMatch": "2027-01-03T19:45:00Z",
-      "probabilitePredite": 85,
-      "dateEnregistrement": "2026-12-26T21:34:18.340Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "529-marqueToujours-2027-01-02T20:00:00Z",
-      "equipeId": 529,
-      "equipeNom": "Stade Rennais",
-      "competition": "Ligue 1",
-      "categorie": "marqueToujours",
-      "adversaire": "Troyes",
-      "domicile": false,
-      "dateMatch": "2027-01-02T20:00:00Z",
-      "probabilitePredite": 85.8,
-      "dateEnregistrement": "2026-12-26T21:34:18.340Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "523-btts-2027-01-03T14:00:00Z",
-      "equipeId": 523,
-      "equipeNom": "Olympique Lyon",
-      "competition": "Ligue 1",
-      "categorie": "btts",
-      "adversaire": "Le Mans",
-      "domicile": false,
-      "dateMatch": "2027-01-03T14:00:00Z",
-      "probabilitePredite": 49.4,
-      "dateEnregistrement": "2026-12-26T21:34:18.340Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "548-btts-2027-01-02T20:00:00Z",
-      "equipeId": 548,
-      "equipeNom": "Monaco",
-      "competition": "Ligue 1",
-      "categorie": "btts",
-      "adversaire": "Nice",
-      "domicile": true,
-      "dateMatch": "2027-01-02T20:00:00Z",
-      "probabilitePredite": 64.6,
-      "dateEnregistrement": "2026-12-26T21:34:18.340Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "529-btts-2027-01-02T20:00:00Z",
-      "equipeId": 529,
-      "equipeNom": "Stade Rennais",
-      "competition": "Ligue 1",
-      "categorie": "btts",
-      "adversaire": "Troyes",
-      "domicile": false,
-      "dateMatch": "2027-01-02T20:00:00Z",
-      "probabilitePredite": 71.6,
-      "dateEnregistrement": "2026-12-26T21:34:18.340Z",
+      "dateEnregistrement": "2026-12-27T05:00:52.013Z",
       "statut": "en_attente"
     },
     {
@@ -7439,7 +7460,7 @@
       "domicile": false,
       "dateMatch": "2027-01-03T19:45:00Z",
       "probabilitePredite": 77.1,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7452,7 +7473,7 @@
       "domicile": false,
       "dateMatch": "2027-01-03T19:45:00Z",
       "probabilitePredite": 55.9,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7465,7 +7486,7 @@
       "domicile": true,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7478,7 +7499,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 66.7,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7491,7 +7512,20 @@
       "domicile": false,
       "dateMatch": "2027-01-03T16:15:00Z",
       "probabilitePredite": 68.3,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "524-marqueToujours-2027-01-03T19:45:00Z",
+      "equipeId": 524,
+      "equipeNom": "PSG",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "RC Lens",
+      "domicile": false,
+      "dateMatch": "2027-01-03T19:45:00Z",
+      "probabilitePredite": 85,
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7504,7 +7538,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T16:00:00Z",
       "probabilitePredite": 70.9,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7517,7 +7551,7 @@
       "domicile": true,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 42.1,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7530,7 +7564,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 57.7,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7543,7 +7577,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T16:00:00Z",
       "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7556,7 +7590,7 @@
       "domicile": false,
       "dateMatch": "2027-01-03T14:00:00Z",
       "probabilitePredite": 77.7,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7569,228 +7603,59 @@
       "domicile": true,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-26T21:34:18.339Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
-      "id": "15-btts-2027-01-08T19:30:00Z",
-      "equipeId": 15,
-      "equipeNom": "Mainz",
-      "competition": "Bundesliga",
-      "categorie": "btts",
-      "adversaire": "Dortmund",
+      "id": "529-marqueToujours-2027-01-02T20:00:00Z",
+      "equipeId": 529,
+      "equipeNom": "Stade Rennais",
+      "competition": "Ligue 1",
+      "categorie": "marqueToujours",
+      "adversaire": "Troyes",
       "domicile": false,
-      "dateMatch": "2027-01-08T19:30:00Z",
+      "dateMatch": "2027-01-02T20:00:00Z",
+      "probabilitePredite": 85.8,
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "523-btts-2027-01-03T14:00:00Z",
+      "equipeId": 523,
+      "equipeNom": "Olympique Lyon",
+      "competition": "Ligue 1",
+      "categorie": "btts",
+      "adversaire": "Le Mans",
+      "domicile": false,
+      "dateMatch": "2027-01-03T14:00:00Z",
+      "probabilitePredite": 49.4,
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "548-btts-2027-01-02T20:00:00Z",
+      "equipeId": 548,
+      "equipeNom": "Monaco",
+      "competition": "Ligue 1",
+      "categorie": "btts",
+      "adversaire": "Nice",
+      "domicile": true,
+      "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 64.6,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
-      "id": "19-btts-2027-01-09T14:30:00Z",
-      "equipeId": 19,
-      "equipeNom": "Frankfurt",
-      "competition": "Bundesliga",
+      "id": "529-btts-2027-01-02T20:00:00Z",
+      "equipeId": 529,
+      "equipeNom": "Stade Rennais",
+      "competition": "Ligue 1",
       "categorie": "btts",
-      "adversaire": "Schalke",
-      "domicile": true,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 59,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "719-btts-2027-01-09T14:30:00Z",
-      "equipeId": 719,
-      "equipeNom": "Elversberg",
-      "competition": "Bundesliga",
-      "categorie": "btts",
-      "adversaire": "Hoffenheim",
+      "adversaire": "Troyes",
       "domicile": false,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 68.7,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "7-btts-2027-01-10T16:30:00Z",
-      "equipeId": 7,
-      "equipeNom": "HSV",
-      "competition": "Bundesliga",
-      "categorie": "btts",
-      "adversaire": "Leverkusen",
-      "domicile": true,
-      "dateMatch": "2027-01-10T16:30:00Z",
-      "probabilitePredite": 61.2,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "28-btts-2027-01-10T14:30:00Z",
-      "equipeId": 28,
-      "equipeNom": "Union Berlin",
-      "competition": "Bundesliga",
-      "categorie": "btts",
-      "adversaire": "Bremen",
-      "domicile": false,
-      "dateMatch": "2027-01-10T14:30:00Z",
-      "probabilitePredite": 62.3,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "17-btts-2027-01-09T14:30:00Z",
-      "equipeId": 17,
-      "equipeNom": "Freiburg",
-      "competition": "Bundesliga",
-      "categorie": "btts",
-      "adversaire": "1. FC Köln",
-      "domicile": false,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 59.2,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "18-btts-2027-01-09T17:30:00Z",
-      "equipeId": 18,
-      "equipeNom": "M'gladbach",
-      "competition": "Bundesliga",
-      "categorie": "btts",
-      "adversaire": "Bayern",
-      "domicile": true,
-      "dateMatch": "2027-01-09T17:30:00Z",
-      "probabilitePredite": 57.4,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "2-btts-2027-01-09T14:30:00Z",
-      "equipeId": 2,
-      "equipeNom": "Hoffenheim",
-      "competition": "Bundesliga",
-      "categorie": "btts",
-      "adversaire": "Elversberg",
-      "domicile": true,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 68.7,
-      "dateEnregistrement": "2026-12-26T21:34:04.244Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5-marqueToujours-2027-01-09T17:30:00Z",
-      "equipeId": 5,
-      "equipeNom": "Bayern",
-      "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "M'gladbach",
-      "domicile": false,
-      "dateMatch": "2027-01-09T17:30:00Z",
-      "probabilitePredite": 86.5,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "719-invaincues-2027-01-09T14:30:00Z",
-      "equipeId": 719,
-      "equipeNom": "Elversberg",
-      "competition": "Bundesliga",
-      "categorie": "invaincues",
-      "adversaire": "Hoffenheim",
-      "domicile": false,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 54.4,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "3-invaincues-2027-01-10T16:30:00Z",
-      "equipeId": 3,
-      "equipeNom": "Leverkusen",
-      "competition": "Bundesliga",
-      "categorie": "invaincues",
-      "adversaire": "HSV",
-      "domicile": false,
-      "dateMatch": "2027-01-10T16:30:00Z",
-      "probabilitePredite": 78.7,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "3-quiMarquent-2027-01-10T16:30:00Z",
-      "equipeId": 3,
-      "equipeNom": "Leverkusen",
-      "competition": "Bundesliga",
-      "categorie": "quiMarquent",
-      "adversaire": "HSV",
-      "domicile": false,
-      "dateMatch": "2027-01-10T16:30:00Z",
-      "probabilitePredite": 62.7,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "16-quiMarquent-2027-01-09T14:30:00Z",
-      "equipeId": 16,
-      "equipeNom": "Augsburg",
-      "competition": "Bundesliga",
-      "categorie": "quiMarquent",
-      "adversaire": "Stuttgart",
-      "domicile": false,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 61.1,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "15-marqueToujours-2027-01-08T19:30:00Z",
-      "equipeId": 15,
-      "equipeNom": "Mainz",
-      "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "Dortmund",
-      "domicile": false,
-      "dateMatch": "2027-01-08T19:30:00Z",
-      "probabilitePredite": 75.3,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "19-marqueToujours-2027-01-09T14:30:00Z",
-      "equipeId": 19,
-      "equipeNom": "Frankfurt",
-      "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "Schalke",
-      "domicile": true,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 79.8,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "719-marqueToujours-2027-01-09T14:30:00Z",
-      "equipeId": 719,
-      "equipeNom": "Elversberg",
-      "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "Hoffenheim",
-      "domicile": false,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "3-marqueToujours-2027-01-10T16:30:00Z",
-      "equipeId": 3,
-      "equipeNom": "Leverkusen",
-      "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "HSV",
-      "domicile": false,
-      "dateMatch": "2027-01-10T16:30:00Z",
-      "probabilitePredite": 87.8,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateMatch": "2027-01-02T20:00:00Z",
+      "probabilitePredite": 71.6,
+      "dateEnregistrement": "2026-12-27T05:00:37.523Z",
       "statut": "en_attente"
     },
     {
@@ -7803,7 +7668,7 @@
       "domicile": true,
       "dateMatch": "2027-01-10T16:30:00Z",
       "probabilitePredite": 74.1,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
       "statut": "en_attente"
     },
     {
@@ -7816,59 +7681,59 @@
       "domicile": false,
       "dateMatch": "2027-01-09T14:30:00Z",
       "probabilitePredite": 85.8,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
       "statut": "en_attente"
     },
     {
-      "id": "721-marqueToujours-2027-01-09T14:30:00Z",
-      "equipeId": 721,
-      "equipeNom": "RB Leipzig",
+      "id": "15-btts-2027-01-08T19:30:00Z",
+      "equipeId": 15,
+      "equipeNom": "Mainz",
       "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "SC Paderborn",
+      "categorie": "btts",
+      "adversaire": "Dortmund",
       "domicile": false,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 90.9,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateMatch": "2027-01-08T19:30:00Z",
+      "probabilitePredite": 64.6,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
       "statut": "en_attente"
     },
     {
-      "id": "17-invaincues-2027-01-09T14:30:00Z",
-      "equipeId": 17,
-      "equipeNom": "Freiburg",
+      "id": "19-btts-2027-01-09T14:30:00Z",
+      "equipeId": 19,
+      "equipeNom": "Frankfurt",
       "competition": "Bundesliga",
-      "categorie": "invaincues",
-      "adversaire": "1. FC Köln",
-      "domicile": false,
-      "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 63.6,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "10-marqueToujours-2027-01-09T14:30:00Z",
-      "equipeId": 10,
-      "equipeNom": "Stuttgart",
-      "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "Augsburg",
+      "categorie": "btts",
+      "adversaire": "Schalke",
       "domicile": true,
       "dateMatch": "2027-01-09T14:30:00Z",
-      "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "probabilitePredite": 59,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
       "statut": "en_attente"
     },
     {
-      "id": "28-marqueToujours-2027-01-10T14:30:00Z",
-      "equipeId": 28,
-      "equipeNom": "Union Berlin",
+      "id": "719-btts-2027-01-09T14:30:00Z",
+      "equipeId": 719,
+      "equipeNom": "Elversberg",
       "competition": "Bundesliga",
-      "categorie": "marqueToujours",
-      "adversaire": "Bremen",
+      "categorie": "btts",
+      "adversaire": "Hoffenheim",
       "domicile": false,
-      "dateMatch": "2027-01-10T14:30:00Z",
-      "probabilitePredite": 71.3,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 68.7,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "7-btts-2027-01-10T16:30:00Z",
+      "equipeId": 7,
+      "equipeNom": "HSV",
+      "competition": "Bundesliga",
+      "categorie": "btts",
+      "adversaire": "Leverkusen",
+      "domicile": true,
+      "dateMatch": "2027-01-10T16:30:00Z",
+      "probabilitePredite": 61.2,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
       "statut": "en_attente"
     },
     {
@@ -7881,7 +7746,7 @@
       "domicile": false,
       "dateMatch": "2027-01-09T14:30:00Z",
       "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
       "statut": "en_attente"
     },
     {
@@ -7894,7 +7759,228 @@
       "domicile": true,
       "dateMatch": "2027-01-09T14:30:00Z",
       "probabilitePredite": 73,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "28-btts-2027-01-10T14:30:00Z",
+      "equipeId": 28,
+      "equipeNom": "Union Berlin",
+      "competition": "Bundesliga",
+      "categorie": "btts",
+      "adversaire": "Bremen",
+      "domicile": false,
+      "dateMatch": "2027-01-10T14:30:00Z",
+      "probabilitePredite": 62.3,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "17-btts-2027-01-09T14:30:00Z",
+      "equipeId": 17,
+      "equipeNom": "Freiburg",
+      "competition": "Bundesliga",
+      "categorie": "btts",
+      "adversaire": "1. FC Köln",
+      "domicile": false,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 59.2,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "18-btts-2027-01-09T17:30:00Z",
+      "equipeId": 18,
+      "equipeNom": "M'gladbach",
+      "competition": "Bundesliga",
+      "categorie": "btts",
+      "adversaire": "Bayern",
+      "domicile": true,
+      "dateMatch": "2027-01-09T17:30:00Z",
+      "probabilitePredite": 57.4,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "2-btts-2027-01-09T14:30:00Z",
+      "equipeId": 2,
+      "equipeNom": "Hoffenheim",
+      "competition": "Bundesliga",
+      "categorie": "btts",
+      "adversaire": "Elversberg",
+      "domicile": true,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 68.7,
+      "dateEnregistrement": "2026-12-27T05:00:23.407Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5-marqueToujours-2027-01-09T17:30:00Z",
+      "equipeId": 5,
+      "equipeNom": "Bayern",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "M'gladbach",
+      "domicile": false,
+      "dateMatch": "2027-01-09T17:30:00Z",
+      "probabilitePredite": 86.5,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "719-invaincues-2027-01-09T14:30:00Z",
+      "equipeId": 719,
+      "equipeNom": "Elversberg",
+      "competition": "Bundesliga",
+      "categorie": "invaincues",
+      "adversaire": "Hoffenheim",
+      "domicile": false,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 54.4,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "3-invaincues-2027-01-10T16:30:00Z",
+      "equipeId": 3,
+      "equipeNom": "Leverkusen",
+      "competition": "Bundesliga",
+      "categorie": "invaincues",
+      "adversaire": "HSV",
+      "domicile": false,
+      "dateMatch": "2027-01-10T16:30:00Z",
+      "probabilitePredite": 78.7,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "3-quiMarquent-2027-01-10T16:30:00Z",
+      "equipeId": 3,
+      "equipeNom": "Leverkusen",
+      "competition": "Bundesliga",
+      "categorie": "quiMarquent",
+      "adversaire": "HSV",
+      "domicile": false,
+      "dateMatch": "2027-01-10T16:30:00Z",
+      "probabilitePredite": 62.7,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "16-quiMarquent-2027-01-09T14:30:00Z",
+      "equipeId": 16,
+      "equipeNom": "Augsburg",
+      "competition": "Bundesliga",
+      "categorie": "quiMarquent",
+      "adversaire": "Stuttgart",
+      "domicile": false,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 61.1,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "15-marqueToujours-2027-01-08T19:30:00Z",
+      "equipeId": 15,
+      "equipeNom": "Mainz",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "Dortmund",
+      "domicile": false,
+      "dateMatch": "2027-01-08T19:30:00Z",
+      "probabilitePredite": 75.3,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "19-marqueToujours-2027-01-09T14:30:00Z",
+      "equipeId": 19,
+      "equipeNom": "Frankfurt",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "Schalke",
+      "domicile": true,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 79.8,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "719-marqueToujours-2027-01-09T14:30:00Z",
+      "equipeId": 719,
+      "equipeNom": "Elversberg",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "Hoffenheim",
+      "domicile": false,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 81.7,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "3-marqueToujours-2027-01-10T16:30:00Z",
+      "equipeId": 3,
+      "equipeNom": "Leverkusen",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "HSV",
+      "domicile": false,
+      "dateMatch": "2027-01-10T16:30:00Z",
+      "probabilitePredite": 87.8,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "721-marqueToujours-2027-01-09T14:30:00Z",
+      "equipeId": 721,
+      "equipeNom": "RB Leipzig",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "SC Paderborn",
+      "domicile": false,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 90.9,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "17-invaincues-2027-01-09T14:30:00Z",
+      "equipeId": 17,
+      "equipeNom": "Freiburg",
+      "competition": "Bundesliga",
+      "categorie": "invaincues",
+      "adversaire": "1. FC Köln",
+      "domicile": false,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 63.6,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "10-marqueToujours-2027-01-09T14:30:00Z",
+      "equipeId": 10,
+      "equipeNom": "Stuttgart",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "Augsburg",
+      "domicile": true,
+      "dateMatch": "2027-01-09T14:30:00Z",
+      "probabilitePredite": 84.3,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "28-marqueToujours-2027-01-10T14:30:00Z",
+      "equipeId": 28,
+      "equipeNom": "Union Berlin",
+      "competition": "Bundesliga",
+      "categorie": "marqueToujours",
+      "adversaire": "Bremen",
+      "domicile": false,
+      "dateMatch": "2027-01-10T14:30:00Z",
+      "probabilitePredite": 71.3,
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
       "statut": "en_attente"
     },
     {
@@ -7907,7 +7993,7 @@
       "domicile": true,
       "dateMatch": "2027-01-09T14:30:00Z",
       "probabilitePredite": 66.9,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
       "statut": "en_attente"
     },
     {
@@ -7920,7 +8006,7 @@
       "domicile": true,
       "dateMatch": "2027-01-09T17:30:00Z",
       "probabilitePredite": 69.9,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
       "statut": "en_attente"
     },
     {
@@ -7933,85 +8019,7 @@
       "domicile": true,
       "dateMatch": "2027-01-09T14:30:00Z",
       "probabilitePredite": 85.8,
-      "dateEnregistrement": "2026-12-26T21:34:04.243Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "108-invaincues-2027-01-03T11:30:00Z",
-      "equipeId": 108,
-      "equipeNom": "Inter",
-      "competition": "Serie A",
-      "categorie": "invaincues",
-      "adversaire": "Sassuolo",
-      "domicile": true,
-      "dateMatch": "2027-01-03T11:30:00Z",
-      "probabilitePredite": 77.1,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "110-invaincues-2027-01-02T14:00:00Z",
-      "equipeId": 110,
-      "equipeNom": "Lazio",
-      "competition": "Serie A",
-      "categorie": "invaincues",
-      "adversaire": "Fiorentina",
-      "domicile": false,
-      "dateMatch": "2027-01-02T14:00:00Z",
-      "probabilitePredite": 78.3,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "108-quiMarquent-2027-01-03T11:30:00Z",
-      "equipeId": 108,
-      "equipeNom": "Inter",
-      "competition": "Serie A",
-      "categorie": "quiMarquent",
-      "adversaire": "Sassuolo",
-      "domicile": true,
-      "dateMatch": "2027-01-03T11:30:00Z",
-      "probabilitePredite": 74.9,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "470-quiMarquent-2027-01-02T17:00:00Z",
-      "equipeId": 470,
-      "equipeNom": "Frosinone",
-      "competition": "Serie A",
-      "categorie": "quiMarquent",
-      "adversaire": "Roma",
-      "domicile": false,
-      "dateMatch": "2027-01-02T17:00:00Z",
-      "probabilitePredite": 57.7,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "110-quiMarquent-2027-01-02T14:00:00Z",
-      "equipeId": 110,
-      "equipeNom": "Lazio",
-      "competition": "Serie A",
-      "categorie": "quiMarquent",
-      "adversaire": "Fiorentina",
-      "domicile": false,
-      "dateMatch": "2027-01-02T14:00:00Z",
-      "probabilitePredite": 70,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "108-marqueToujours-2027-01-03T11:30:00Z",
-      "equipeId": 108,
-      "equipeNom": "Inter",
-      "competition": "Serie A",
-      "categorie": "marqueToujours",
-      "adversaire": "Sassuolo",
-      "domicile": true,
-      "dateMatch": "2027-01-03T11:30:00Z",
-      "probabilitePredite": 93.3,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:23.406Z",
       "statut": "en_attente"
     },
     {
@@ -8024,7 +8032,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T17:00:00Z",
       "probabilitePredite": 87.8,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8037,7 +8045,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T14:00:00Z",
       "probabilitePredite": 91.4,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8050,7 +8058,7 @@
       "domicile": true,
       "dateMatch": "2027-01-03T11:30:00Z",
       "probabilitePredite": 73.7,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8063,7 +8071,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T17:00:00Z",
       "probabilitePredite": 79,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8076,7 +8084,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T14:00:00Z",
       "probabilitePredite": 68.2,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8089,20 +8097,7 @@
       "domicile": false,
       "dateMatch": "2027-01-03T11:30:00Z",
       "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "98-invaincues-2027-01-02T19:45:00Z",
-      "equipeId": 98,
-      "equipeNom": "Milan",
-      "competition": "Serie A",
-      "categorie": "invaincues",
-      "adversaire": "Monza",
-      "domicile": false,
-      "dateMatch": "2027-01-02T19:45:00Z",
-      "probabilitePredite": 73.4,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8115,7 +8110,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T19:45:00Z",
       "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8128,46 +8123,7 @@
       "domicile": false,
       "dateMatch": "2027-01-03T19:45:00Z",
       "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5911-invaincues-2027-01-02T19:45:00Z",
-      "equipeId": 5911,
-      "equipeNom": "Monza",
-      "competition": "Serie A",
-      "categorie": "invaincues",
-      "adversaire": "Milan",
-      "domicile": true,
-      "dateMatch": "2027-01-02T19:45:00Z",
-      "probabilitePredite": 49.4,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "586-invaincues-2027-01-02T14:00:00Z",
-      "equipeId": 586,
-      "equipeNom": "Torino",
-      "competition": "Serie A",
-      "categorie": "invaincues",
-      "adversaire": "Venezia FC",
-      "domicile": true,
-      "dateMatch": "2027-01-02T14:00:00Z",
-      "probabilitePredite": 65.2,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "5911-quiMarquent-2027-01-02T19:45:00Z",
-      "equipeId": 5911,
-      "equipeNom": "Monza",
-      "competition": "Serie A",
-      "categorie": "quiMarquent",
-      "adversaire": "Milan",
-      "domicile": true,
-      "dateMatch": "2027-01-02T19:45:00Z",
-      "probabilitePredite": 35.5,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8180,7 +8136,7 @@
       "domicile": true,
       "dateMatch": "2027-01-02T19:45:00Z",
       "probabilitePredite": 75.3,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8193,7 +8149,7 @@
       "domicile": true,
       "dateMatch": "2027-01-02T14:00:00Z",
       "probabilitePredite": 74.1,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8206,33 +8162,7 @@
       "domicile": true,
       "dateMatch": "2027-01-03T19:45:00Z",
       "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "102-invaincues-2027-01-03T14:00:00Z",
-      "equipeId": 102,
-      "equipeNom": "Atalanta",
-      "competition": "Serie A",
-      "categorie": "invaincues",
-      "adversaire": "Udinese",
-      "domicile": false,
-      "dateMatch": "2027-01-03T14:00:00Z",
-      "probabilitePredite": 71,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "102-quiMarquent-2027-01-03T14:00:00Z",
-      "equipeId": 102,
-      "equipeNom": "Atalanta",
-      "competition": "Serie A",
-      "categorie": "quiMarquent",
-      "adversaire": "Udinese",
-      "domicile": false,
-      "dateMatch": "2027-01-03T14:00:00Z",
-      "probabilitePredite": 57.7,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
@@ -8245,85 +8175,163 @@
       "domicile": false,
       "dateMatch": "2027-01-03T14:00:00Z",
       "probabilitePredite": 87.8,
-      "dateEnregistrement": "2026-12-26T21:33:49.795Z",
+      "dateEnregistrement": "2026-12-27T05:00:08.942Z",
       "statut": "en_attente"
     },
     {
-      "id": "81-marqueToujours-2027-01-02T20:00:00Z",
-      "equipeId": 81,
-      "equipeNom": "Barça",
-      "competition": "La Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Espanyol",
-      "domicile": false,
-      "dateMatch": "2027-01-02T20:00:00Z",
-      "probabilitePredite": 88.9,
-      "dateEnregistrement": "2026-12-26T21:33:35.597Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "78-marqueToujours-2027-01-02T13:00:00Z",
-      "equipeId": 78,
-      "equipeNom": "Atleti",
-      "competition": "La Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Rayo Vallecano",
-      "domicile": false,
-      "dateMatch": "2027-01-02T13:00:00Z",
-      "probabilitePredite": 84.3,
-      "dateEnregistrement": "2026-12-26T21:33:35.597Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "86-marqueToujours-2027-01-03T15:15:00Z",
-      "equipeId": 86,
-      "equipeNom": "Real Madrid",
-      "competition": "La Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Getafe",
+      "id": "108-invaincues-2027-01-03T11:30:00Z",
+      "equipeId": 108,
+      "equipeNom": "Inter",
+      "competition": "Serie A",
+      "categorie": "invaincues",
+      "adversaire": "Sassuolo",
       "domicile": true,
-      "dateMatch": "2027-01-03T15:15:00Z",
-      "probabilitePredite": 90.5,
-      "dateEnregistrement": "2026-12-26T21:33:35.597Z",
+      "dateMatch": "2027-01-03T11:30:00Z",
+      "probabilitePredite": 77.1,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
       "statut": "en_attente"
     },
     {
-      "id": "90-marqueToujours-2027-01-04T20:00:00Z",
-      "equipeId": 90,
-      "equipeNom": "Real Betis",
-      "competition": "La Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Alavés",
-      "domicile": true,
-      "dateMatch": "2027-01-04T20:00:00Z",
-      "probabilitePredite": 85,
-      "dateEnregistrement": "2026-12-26T21:33:35.597Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "77-marqueToujours-2027-01-03T17:30:00Z",
-      "equipeId": 77,
-      "equipeNom": "Athletic",
-      "competition": "La Liga",
-      "categorie": "marqueToujours",
-      "adversaire": "Santander",
+      "id": "110-invaincues-2027-01-02T14:00:00Z",
+      "equipeId": 110,
+      "equipeNom": "Lazio",
+      "competition": "Serie A",
+      "categorie": "invaincues",
+      "adversaire": "Fiorentina",
       "domicile": false,
-      "dateMatch": "2027-01-03T17:30:00Z",
-      "probabilitePredite": 86.5,
-      "dateEnregistrement": "2026-12-26T21:33:35.597Z",
+      "dateMatch": "2027-01-02T14:00:00Z",
+      "probabilitePredite": 78.3,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
       "statut": "en_attente"
     },
     {
-      "id": "90-btts-2027-01-04T20:00:00Z",
-      "equipeId": 90,
-      "equipeNom": "Real Betis",
-      "competition": "La Liga",
-      "categorie": "btts",
-      "adversaire": "Alavés",
+      "id": "108-quiMarquent-2027-01-03T11:30:00Z",
+      "equipeId": 108,
+      "equipeNom": "Inter",
+      "competition": "Serie A",
+      "categorie": "quiMarquent",
+      "adversaire": "Sassuolo",
       "domicile": true,
-      "dateMatch": "2027-01-04T20:00:00Z",
-      "probabilitePredite": 64.4,
-      "dateEnregistrement": "2026-12-26T21:33:35.597Z",
+      "dateMatch": "2027-01-03T11:30:00Z",
+      "probabilitePredite": 74.9,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "470-quiMarquent-2027-01-02T17:00:00Z",
+      "equipeId": 470,
+      "equipeNom": "Frosinone",
+      "competition": "Serie A",
+      "categorie": "quiMarquent",
+      "adversaire": "Roma",
+      "domicile": false,
+      "dateMatch": "2027-01-02T17:00:00Z",
+      "probabilitePredite": 57.7,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "110-quiMarquent-2027-01-02T14:00:00Z",
+      "equipeId": 110,
+      "equipeNom": "Lazio",
+      "competition": "Serie A",
+      "categorie": "quiMarquent",
+      "adversaire": "Fiorentina",
+      "domicile": false,
+      "dateMatch": "2027-01-02T14:00:00Z",
+      "probabilitePredite": 70,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "108-marqueToujours-2027-01-03T11:30:00Z",
+      "equipeId": 108,
+      "equipeNom": "Inter",
+      "competition": "Serie A",
+      "categorie": "marqueToujours",
+      "adversaire": "Sassuolo",
+      "domicile": true,
+      "dateMatch": "2027-01-03T11:30:00Z",
+      "probabilitePredite": 93.3,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "98-invaincues-2027-01-02T19:45:00Z",
+      "equipeId": 98,
+      "equipeNom": "Milan",
+      "competition": "Serie A",
+      "categorie": "invaincues",
+      "adversaire": "Monza",
+      "domicile": false,
+      "dateMatch": "2027-01-02T19:45:00Z",
+      "probabilitePredite": 73.4,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5911-invaincues-2027-01-02T19:45:00Z",
+      "equipeId": 5911,
+      "equipeNom": "Monza",
+      "competition": "Serie A",
+      "categorie": "invaincues",
+      "adversaire": "Milan",
+      "domicile": true,
+      "dateMatch": "2027-01-02T19:45:00Z",
+      "probabilitePredite": 49.4,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "586-invaincues-2027-01-02T14:00:00Z",
+      "equipeId": 586,
+      "equipeNom": "Torino",
+      "competition": "Serie A",
+      "categorie": "invaincues",
+      "adversaire": "Venezia FC",
+      "domicile": true,
+      "dateMatch": "2027-01-02T14:00:00Z",
+      "probabilitePredite": 65.2,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "5911-quiMarquent-2027-01-02T19:45:00Z",
+      "equipeId": 5911,
+      "equipeNom": "Monza",
+      "competition": "Serie A",
+      "categorie": "quiMarquent",
+      "adversaire": "Milan",
+      "domicile": true,
+      "dateMatch": "2027-01-02T19:45:00Z",
+      "probabilitePredite": 35.5,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "102-invaincues-2027-01-03T14:00:00Z",
+      "equipeId": 102,
+      "equipeNom": "Atalanta",
+      "competition": "Serie A",
+      "categorie": "invaincues",
+      "adversaire": "Udinese",
+      "domicile": false,
+      "dateMatch": "2027-01-03T14:00:00Z",
+      "probabilitePredite": 71,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "102-quiMarquent-2027-01-03T14:00:00Z",
+      "equipeId": 102,
+      "equipeNom": "Atalanta",
+      "competition": "Serie A",
+      "categorie": "quiMarquent",
+      "adversaire": "Udinese",
+      "domicile": false,
+      "dateMatch": "2027-01-03T14:00:00Z",
+      "probabilitePredite": 57.7,
+      "dateEnregistrement": "2026-12-27T05:00:08.941Z",
       "statut": "en_attente"
     },
     {
@@ -8336,7 +8344,7 @@
       "domicile": false,
       "dateMatch": "2027-01-03T13:00:00Z",
       "probabilitePredite": 65.9,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8349,7 +8357,7 @@
       "domicile": true,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 33,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8362,7 +8370,7 @@
       "domicile": true,
       "dateMatch": "2027-01-03T13:00:00Z",
       "probabilitePredite": 57.8,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8375,7 +8383,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 84.8,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8388,7 +8396,7 @@
       "domicile": true,
       "dateMatch": "2027-01-03T13:00:00Z",
       "probabilitePredite": 42.1,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8401,7 +8409,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 65.7,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8414,7 +8422,7 @@
       "domicile": true,
       "dateMatch": "2027-01-03T13:00:00Z",
       "probabilitePredite": 77.7,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8427,7 +8435,20 @@
       "domicile": true,
       "dateMatch": "2027-01-02T20:00:00Z",
       "probabilitePredite": 63.2,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "81-marqueToujours-2027-01-02T20:00:00Z",
+      "equipeId": 81,
+      "equipeNom": "Barça",
+      "competition": "La Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Espanyol",
+      "domicile": false,
+      "dateMatch": "2027-01-02T20:00:00Z",
+      "probabilitePredite": 88.9,
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8440,7 +8461,7 @@
       "domicile": false,
       "dateMatch": "2027-01-04T20:00:00Z",
       "probabilitePredite": 58.8,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8453,7 +8474,7 @@
       "domicile": true,
       "dateMatch": "2027-01-03T15:15:00Z",
       "probabilitePredite": 92.7,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8466,7 +8487,7 @@
       "domicile": false,
       "dateMatch": "2027-01-04T20:00:00Z",
       "probabilitePredite": 46.3,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8479,7 +8500,7 @@
       "domicile": false,
       "dateMatch": "2027-01-02T13:00:00Z",
       "probabilitePredite": 57.7,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8492,7 +8513,33 @@
       "domicile": false,
       "dateMatch": "2027-01-04T20:00:00Z",
       "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "78-marqueToujours-2027-01-02T13:00:00Z",
+      "equipeId": 78,
+      "equipeNom": "Atleti",
+      "competition": "La Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Rayo Vallecano",
+      "domicile": false,
+      "dateMatch": "2027-01-02T13:00:00Z",
+      "probabilitePredite": 84.3,
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "86-marqueToujours-2027-01-03T15:15:00Z",
+      "equipeId": 86,
+      "equipeNom": "Real Madrid",
+      "competition": "La Liga",
+      "categorie": "marqueToujours",
+      "adversaire": "Getafe",
+      "domicile": true,
+      "dateMatch": "2027-01-03T15:15:00Z",
+      "probabilitePredite": 90.5,
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8505,176 +8552,46 @@
       "domicile": false,
       "dateMatch": "2027-01-03T17:30:00Z",
       "probabilitePredite": 73.7,
-      "dateEnregistrement": "2026-12-26T21:33:35.596Z",
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
-      "id": "66-marqueToujours-2026-12-27T16:30:00Z",
-      "equipeId": 66,
-      "equipeNom": "Man United",
-      "competition": "Premier League",
+      "id": "90-marqueToujours-2027-01-04T20:00:00Z",
+      "equipeId": 90,
+      "equipeNom": "Real Betis",
+      "competition": "La Liga",
       "categorie": "marqueToujours",
-      "adversaire": "Nottingham",
+      "adversaire": "Alavés",
       "domicile": true,
-      "dateMatch": "2026-12-27T16:30:00Z",
-      "probabilitePredite": 71.3,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
+      "dateMatch": "2027-01-04T20:00:00Z",
+      "probabilitePredite": 85,
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
-      "id": "354-marqueToujours-2026-12-27T19:00:00Z",
-      "equipeId": 354,
-      "equipeNom": "Crystal Palace",
-      "competition": "Premier League",
+      "id": "77-marqueToujours-2027-01-03T17:30:00Z",
+      "equipeId": 77,
+      "equipeNom": "Athletic",
+      "competition": "La Liga",
       "categorie": "marqueToujours",
-      "adversaire": "Arsenal",
-      "domicile": true,
-      "dateMatch": "2026-12-27T19:00:00Z",
-      "probabilitePredite": 66.7,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
+      "adversaire": "Santander",
+      "domicile": false,
+      "dateMatch": "2027-01-03T17:30:00Z",
+      "probabilitePredite": 86.5,
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
-      "id": "57-btts-2026-12-27T19:00:00Z",
-      "equipeId": 57,
-      "equipeNom": "Arsenal",
-      "competition": "Premier League",
+      "id": "90-btts-2027-01-04T20:00:00Z",
+      "equipeId": 90,
+      "equipeNom": "Real Betis",
+      "competition": "La Liga",
       "categorie": "btts",
-      "adversaire": "Crystal Palace",
-      "domicile": false,
-      "dateMatch": "2026-12-27T19:00:00Z",
-      "probabilitePredite": 65.8,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "66-btts-2026-12-27T16:30:00Z",
-      "equipeId": 66,
-      "equipeNom": "Man United",
-      "competition": "Premier League",
-      "categorie": "btts",
-      "adversaire": "Nottingham",
+      "adversaire": "Alavés",
       "domicile": true,
-      "dateMatch": "2026-12-27T16:30:00Z",
-      "probabilitePredite": 65.2,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "354-btts-2026-12-27T19:00:00Z",
-      "equipeId": 354,
-      "equipeNom": "Crystal Palace",
-      "competition": "Premier League",
-      "categorie": "btts",
-      "adversaire": "Arsenal",
-      "domicile": true,
-      "dateMatch": "2026-12-27T19:00:00Z",
-      "probabilitePredite": 65.8,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "58-marqueToujours-2026-12-30T20:15:00Z",
-      "equipeId": 58,
-      "equipeNom": "Aston Villa",
-      "competition": "Premier League",
-      "categorie": "marqueToujours",
-      "adversaire": "Liverpool",
-      "domicile": true,
-      "dateMatch": "2026-12-30T20:15:00Z",
-      "probabilitePredite": 80.8,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "322-marqueToujours-2026-12-29T19:30:00Z",
-      "equipeId": 322,
-      "equipeNom": "Hull City",
-      "competition": "Premier League",
-      "categorie": "marqueToujours",
-      "adversaire": "Leeds United",
-      "domicile": true,
-      "dateMatch": "2026-12-29T19:30:00Z",
-      "probabilitePredite": 68.3,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "71-marqueToujours-2026-12-30T19:30:00Z",
-      "equipeId": 71,
-      "equipeNom": "Sunderland",
-      "competition": "Premier League",
-      "categorie": "marqueToujours",
-      "adversaire": "Man United",
-      "domicile": false,
-      "dateMatch": "2026-12-30T19:30:00Z",
-      "probabilitePredite": 83.5,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "65-marqueToujours-2026-12-29T20:15:00Z",
-      "equipeId": 65,
-      "equipeNom": "Man City",
-      "competition": "Premier League",
-      "categorie": "marqueToujours",
-      "adversaire": "Everton",
-      "domicile": false,
-      "dateMatch": "2026-12-29T20:15:00Z",
-      "probabilitePredite": 81.7,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "397-marqueToujours-2026-12-29T19:30:00Z",
-      "equipeId": 397,
-      "equipeNom": "Brighton Hove",
-      "competition": "Premier League",
-      "categorie": "marqueToujours",
-      "adversaire": "Tottenham",
-      "domicile": false,
-      "dateMatch": "2026-12-29T19:30:00Z",
-      "probabilitePredite": 63.2,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "65-btts-2026-12-29T20:15:00Z",
-      "equipeId": 65,
-      "equipeNom": "Man City",
-      "competition": "Premier League",
-      "categorie": "btts",
-      "adversaire": "Everton",
-      "domicile": false,
-      "dateMatch": "2026-12-29T20:15:00Z",
-      "probabilitePredite": 60.4,
-      "dateEnregistrement": "2026-12-26T21:33:21.397Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "354-invaincues-2026-12-27T19:00:00Z",
-      "equipeId": 354,
-      "equipeNom": "Crystal Palace",
-      "competition": "Premier League",
-      "categorie": "invaincues",
-      "adversaire": "Arsenal",
-      "domicile": true,
-      "dateMatch": "2026-12-27T19:00:00Z",
-      "probabilitePredite": 45.3,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "354-quiMarquent-2026-12-27T19:00:00Z",
-      "equipeId": 354,
-      "equipeNom": "Crystal Palace",
-      "competition": "Premier League",
-      "categorie": "quiMarquent",
-      "adversaire": "Arsenal",
-      "domicile": true,
-      "dateMatch": "2026-12-27T19:00:00Z",
-      "probabilitePredite": 40,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
+      "dateMatch": "2027-01-04T20:00:00Z",
+      "probabilitePredite": 64.4,
+      "dateEnregistrement": "2026-12-27T04:59:53.803Z",
       "statut": "en_attente"
     },
     {
@@ -8687,20 +8604,72 @@
       "domicile": false,
       "dateMatch": "2026-12-27T19:00:00Z",
       "probabilitePredite": 88.9,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
       "statut": "en_attente"
     },
     {
-      "id": "58-invaincues-2026-12-30T20:15:00Z",
-      "equipeId": 58,
-      "equipeNom": "Aston Villa",
+      "id": "66-marqueToujours-2026-12-27T16:30:00Z",
+      "equipeId": 66,
+      "equipeNom": "Man United",
       "competition": "Premier League",
-      "categorie": "invaincues",
-      "adversaire": "Liverpool",
+      "categorie": "marqueToujours",
+      "adversaire": "Nottingham",
       "domicile": true,
-      "dateMatch": "2026-12-30T20:15:00Z",
-      "probabilitePredite": 69.1,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
+      "dateMatch": "2026-12-27T16:30:00Z",
+      "probabilitePredite": 71.3,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "354-marqueToujours-2026-12-27T19:00:00Z",
+      "equipeId": 354,
+      "equipeNom": "Crystal Palace",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Arsenal",
+      "domicile": true,
+      "dateMatch": "2026-12-27T19:00:00Z",
+      "probabilitePredite": 66.7,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "57-btts-2026-12-27T19:00:00Z",
+      "equipeId": 57,
+      "equipeNom": "Arsenal",
+      "competition": "Premier League",
+      "categorie": "btts",
+      "adversaire": "Crystal Palace",
+      "domicile": false,
+      "dateMatch": "2026-12-27T19:00:00Z",
+      "probabilitePredite": 65.8,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "66-btts-2026-12-27T16:30:00Z",
+      "equipeId": 66,
+      "equipeNom": "Man United",
+      "competition": "Premier League",
+      "categorie": "btts",
+      "adversaire": "Nottingham",
+      "domicile": true,
+      "dateMatch": "2026-12-27T16:30:00Z",
+      "probabilitePredite": 65.2,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "354-btts-2026-12-27T19:00:00Z",
+      "equipeId": 354,
+      "equipeNom": "Crystal Palace",
+      "competition": "Premier League",
+      "categorie": "btts",
+      "adversaire": "Arsenal",
+      "domicile": true,
+      "dateMatch": "2026-12-27T19:00:00Z",
+      "probabilitePredite": 65.8,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
       "statut": "en_attente"
     },
     {
@@ -8713,59 +8682,20 @@
       "domicile": true,
       "dateMatch": "2026-12-30T20:15:00Z",
       "probabilitePredite": 54.1,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
       "statut": "en_attente"
     },
     {
-      "id": "65-invaincues-2026-12-29T20:15:00Z",
-      "equipeId": 65,
-      "equipeNom": "Man City",
+      "id": "58-marqueToujours-2026-12-30T20:15:00Z",
+      "equipeId": 58,
+      "equipeNom": "Aston Villa",
       "competition": "Premier League",
-      "categorie": "invaincues",
-      "adversaire": "Everton",
-      "domicile": false,
-      "dateMatch": "2026-12-29T20:15:00Z",
-      "probabilitePredite": 70.9,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "397-invaincues-2026-12-29T19:30:00Z",
-      "equipeId": 397,
-      "equipeNom": "Brighton Hove",
-      "competition": "Premier League",
-      "categorie": "invaincues",
-      "adversaire": "Tottenham",
-      "domicile": false,
-      "dateMatch": "2026-12-29T19:30:00Z",
-      "probabilitePredite": 76.7,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "64-invaincues-2026-12-30T20:15:00Z",
-      "equipeId": 64,
-      "equipeNom": "Liverpool",
-      "competition": "Premier League",
-      "categorie": "invaincues",
-      "adversaire": "Aston Villa",
-      "domicile": false,
+      "categorie": "marqueToujours",
+      "adversaire": "Liverpool",
+      "domicile": true,
       "dateMatch": "2026-12-30T20:15:00Z",
-      "probabilitePredite": 53.4,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
-      "statut": "en_attente"
-    },
-    {
-      "id": "71-quiMarquent-2026-12-30T19:30:00Z",
-      "equipeId": 71,
-      "equipeNom": "Sunderland",
-      "competition": "Premier League",
-      "categorie": "quiMarquent",
-      "adversaire": "Man United",
-      "domicile": false,
-      "dateMatch": "2026-12-30T19:30:00Z",
-      "probabilitePredite": 57.7,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
+      "probabilitePredite": 80.8,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
       "statut": "en_attente"
     },
     {
@@ -8778,7 +8708,98 @@
       "domicile": false,
       "dateMatch": "2026-12-29T19:30:00Z",
       "probabilitePredite": 33.3,
-      "dateEnregistrement": "2026-12-26T21:33:21.396Z",
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "322-marqueToujours-2026-12-29T19:30:00Z",
+      "equipeId": 322,
+      "equipeNom": "Hull City",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Leeds United",
+      "domicile": true,
+      "dateMatch": "2026-12-29T19:30:00Z",
+      "probabilitePredite": 68.3,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "71-marqueToujours-2026-12-30T19:30:00Z",
+      "equipeId": 71,
+      "equipeNom": "Sunderland",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Man United",
+      "domicile": false,
+      "dateMatch": "2026-12-30T19:30:00Z",
+      "probabilitePredite": 83.5,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "65-marqueToujours-2026-12-29T20:15:00Z",
+      "equipeId": 65,
+      "equipeNom": "Man City",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Everton",
+      "domicile": false,
+      "dateMatch": "2026-12-29T20:15:00Z",
+      "probabilitePredite": 80.8,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "397-marqueToujours-2026-12-29T19:30:00Z",
+      "equipeId": 397,
+      "equipeNom": "Brighton Hove",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Tottenham",
+      "domicile": false,
+      "dateMatch": "2026-12-29T19:30:00Z",
+      "probabilitePredite": 63.2,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "65-btts-2026-12-29T20:15:00Z",
+      "equipeId": 65,
+      "equipeNom": "Man City",
+      "competition": "Premier League",
+      "categorie": "btts",
+      "adversaire": "Everton",
+      "domicile": false,
+      "dateMatch": "2026-12-29T20:15:00Z",
+      "probabilitePredite": 61.9,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "65-quiMarquent-2026-12-29T20:15:00Z",
+      "equipeId": 65,
+      "equipeNom": "Man City",
+      "competition": "Premier League",
+      "categorie": "quiMarquent",
+      "adversaire": "Everton",
+      "domicile": false,
+      "dateMatch": "2026-12-29T20:15:00Z",
+      "probabilitePredite": 55.9,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "67-marqueToujours-2026-12-30T19:30:00Z",
+      "equipeId": 67,
+      "equipeNom": "Newcastle",
+      "competition": "Premier League",
+      "categorie": "marqueToujours",
+      "adversaire": "Nottingham",
+      "domicile": true,
+      "dateMatch": "2026-12-30T19:30:00Z",
+      "probabilitePredite": 76.5,
+      "dateEnregistrement": "2026-12-27T04:59:39.456Z",
       "statut": "en_attente"
     },
     {
@@ -8791,7 +8812,7 @@
       "domicile": false,
       "dateMatch": "2026-12-27T19:00:00Z",
       "probabilitePredite": 74.9,
-      "dateEnregistrement": "2026-12-26T21:33:21.395Z",
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
       "statut": "en_attente"
     },
     {
@@ -8804,7 +8825,46 @@
       "domicile": false,
       "dateMatch": "2026-12-27T16:30:00Z",
       "probabilitePredite": 74.1,
-      "dateEnregistrement": "2026-12-26T21:33:21.395Z",
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "354-invaincues-2026-12-27T19:00:00Z",
+      "equipeId": 354,
+      "equipeNom": "Crystal Palace",
+      "competition": "Premier League",
+      "categorie": "invaincues",
+      "adversaire": "Arsenal",
+      "domicile": true,
+      "dateMatch": "2026-12-27T19:00:00Z",
+      "probabilitePredite": 45.3,
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "354-quiMarquent-2026-12-27T19:00:00Z",
+      "equipeId": 354,
+      "equipeNom": "Crystal Palace",
+      "competition": "Premier League",
+      "categorie": "quiMarquent",
+      "adversaire": "Arsenal",
+      "domicile": true,
+      "dateMatch": "2026-12-27T19:00:00Z",
+      "probabilitePredite": 40,
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "58-invaincues-2026-12-30T20:15:00Z",
+      "equipeId": 58,
+      "equipeNom": "Aston Villa",
+      "competition": "Premier League",
+      "categorie": "invaincues",
+      "adversaire": "Liverpool",
+      "domicile": true,
+      "dateMatch": "2026-12-30T20:15:00Z",
+      "probabilitePredite": 69.1,
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
       "statut": "en_attente"
     },
     {
@@ -8817,7 +8877,59 @@
       "domicile": false,
       "dateMatch": "2026-12-30T19:30:00Z",
       "probabilitePredite": 76.5,
-      "dateEnregistrement": "2026-12-26T21:33:21.395Z",
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "65-invaincues-2026-12-29T20:15:00Z",
+      "equipeId": 65,
+      "equipeNom": "Man City",
+      "competition": "Premier League",
+      "categorie": "invaincues",
+      "adversaire": "Everton",
+      "domicile": false,
+      "dateMatch": "2026-12-29T20:15:00Z",
+      "probabilitePredite": 72.8,
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "397-invaincues-2026-12-29T19:30:00Z",
+      "equipeId": 397,
+      "equipeNom": "Brighton Hove",
+      "competition": "Premier League",
+      "categorie": "invaincues",
+      "adversaire": "Tottenham",
+      "domicile": false,
+      "dateMatch": "2026-12-29T19:30:00Z",
+      "probabilitePredite": 76.7,
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "64-invaincues-2026-12-30T20:15:00Z",
+      "equipeId": 64,
+      "equipeNom": "Liverpool",
+      "competition": "Premier League",
+      "categorie": "invaincues",
+      "adversaire": "Aston Villa",
+      "domicile": false,
+      "dateMatch": "2026-12-30T20:15:00Z",
+      "probabilitePredite": 53.4,
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
+      "statut": "en_attente"
+    },
+    {
+      "id": "71-quiMarquent-2026-12-30T19:30:00Z",
+      "equipeId": 71,
+      "equipeNom": "Sunderland",
+      "competition": "Premier League",
+      "categorie": "quiMarquent",
+      "adversaire": "Man United",
+      "domicile": false,
+      "dateMatch": "2026-12-30T19:30:00Z",
+      "probabilitePredite": 57.7,
+      "dateEnregistrement": "2026-12-27T04:59:39.455Z",
       "statut": "en_attente"
     },
     {
@@ -9253,7 +9365,12 @@
       "dateMatch": "2026-12-26T20:00:00Z",
       "probabilitePredite": 54.9,
       "dateEnregistrement": "2026-12-26T12:41:10.098Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-1",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-27T04:59:39.454Z"
     },
     {
       "id": "62-btts-2026-12-26T15:00:00Z",
@@ -9284,7 +9401,12 @@
       "dateMatch": "2026-12-26T20:00:00Z",
       "probabilitePredite": 54,
       "dateEnregistrement": "2026-12-26T12:41:10.097Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-1",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-27T04:59:39.454Z"
     },
     {
       "id": "322-marqueToujours-2026-12-26T17:30:00Z",
@@ -9333,7 +9455,12 @@
       "dateMatch": "2026-12-26T20:00:00Z",
       "probabilitePredite": 69.9,
       "dateEnregistrement": "2026-12-26T12:41:10.097Z",
-      "statut": "en_attente"
+      "statut": "reussi",
+      "resultatReel": {
+        "score": "2-1",
+        "issue": "V"
+      },
+      "dateResolution": "2026-12-27T04:59:39.454Z"
     },
     {
       "id": "397-invaincues-2026-12-26T15:00:00Z",
@@ -23381,42 +23508,6 @@
         "issue": "V"
       },
       "dateResolution": "2026-11-28T19:46:32.618Z"
-    },
-    {
-      "id": "328-marqueToujours-2026-11-28T15:00:00Z",
-      "equipeId": 328,
-      "equipeNom": "Burnley",
-      "competition": "Championship",
-      "categorie": "marqueToujours",
-      "adversaire": "Millwall",
-      "domicile": false,
-      "dateMatch": "2026-11-28T15:00:00Z",
-      "probabilitePredite": 81.1,
-      "dateEnregistrement": "2026-11-25T21:25:45.348Z",
-      "statut": "reussi",
-      "resultatReel": {
-        "score": "1-0",
-        "issue": "V"
-      },
-      "dateResolution": "2026-11-28T19:46:32.618Z"
-    },
-    {
-      "id": "70-marqueToujours-2026-11-25T20:00:00Z",
-      "equipeId": 70,
-      "equipeNom": "Stoke",
-      "competition": "Championship",
-      "categorie": "marqueToujours",
-      "adversaire": "Millwall",
-      "domicile": true,
-      "dateMatch": "2026-11-25T20:00:00Z",
-      "probabilitePredite": 80.1,
-      "dateEnregistrement": "2026-11-25T07:48:35.376Z",
-      "statut": "reussi",
-      "resultatReel": {
-        "score": "2-1",
-        "issue": "V"
-      },
-      "dateResolution": "2026-11-26T07:39:52.580Z"
     }
   ],
   "invaincues": [
@@ -24904,6 +24995,109 @@
       ]
     },
     {
+      "id": 65,
+      "nom": "Man City",
+      "blason": "https://crests.football-data.org/65.png",
+      "competition": "Premier League",
+      "pays": "Angleterre",
+      "dernierMatch": "2026-12-26T20:00:00Z",
+      "detail": [
+        {
+          "date": "2026-11-07T17:30:00Z",
+          "adversaire": "Nottingham",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 3,
+          "score": "1-3",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-21T12:30:00Z",
+          "adversaire": "Fulham",
+          "domicile": true,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-11-29T16:30:00Z",
+          "adversaire": "Arsenal",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 2,
+          "score": "2-2",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-02T19:30:00Z",
+          "adversaire": "Leeds United",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 0,
+          "score": "2-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-05T20:00:00Z",
+          "adversaire": "Brentford",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-12T17:30:00Z",
+          "adversaire": "Chelsea",
+          "domicile": true,
+          "butsPour": 3,
+          "butsContre": 3,
+          "score": "3-3",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-19T15:00:00Z",
+          "adversaire": "Hull City",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-26T20:00:00Z",
+          "adversaire": "Newcastle",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        }
+      ],
+      "serie": 7,
+      "prochainsMatchs": [
+        {
+          "date": "2026-12-29T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Everton",
+          "exterieur": "Man City"
+        },
+        {
+          "date": "2027-01-03T16:30:00Z",
+          "competition": "Premier League",
+          "domicile": "Man City",
+          "exterieur": "Tottenham"
+        },
+        {
+          "date": "2027-01-06T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Leeds United",
+          "exterieur": "Man City"
+        }
+      ]
+    },
+    {
       "id": 98,
       "nom": "Milan",
       "blason": "https://crests.football-data.org/98.png",
@@ -25602,109 +25796,6 @@
           "competition": "Bundesliga",
           "domicile": "Leverkusen",
           "exterieur": "Schalke"
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "nom": "Man City",
-      "blason": "https://crests.football-data.org/65.png",
-      "competition": "Premier League",
-      "pays": "Angleterre",
-      "dernierMatch": "2026-12-19T15:00:00Z",
-      "detail": [
-        {
-          "date": "2026-10-31T15:00:00Z",
-          "adversaire": "Brighton Hove",
-          "domicile": true,
-          "butsPour": 0,
-          "butsContre": 1,
-          "score": "0-1",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-07T17:30:00Z",
-          "adversaire": "Nottingham",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 3,
-          "score": "1-3",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-21T12:30:00Z",
-          "adversaire": "Fulham",
-          "domicile": true,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-11-29T16:30:00Z",
-          "adversaire": "Arsenal",
-          "domicile": false,
-          "butsPour": 2,
-          "butsContre": 2,
-          "score": "2-2",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-02T19:30:00Z",
-          "adversaire": "Leeds United",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 0,
-          "score": "2-0",
-          "issue": "V"
-        },
-        {
-          "date": "2026-12-05T20:00:00Z",
-          "adversaire": "Brentford",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-12T17:30:00Z",
-          "adversaire": "Chelsea",
-          "domicile": true,
-          "butsPour": 3,
-          "butsContre": 3,
-          "score": "3-3",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "adversaire": "Hull City",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 1,
-          "score": "2-1",
-          "issue": "V"
-        }
-      ],
-      "serie": 6,
-      "prochainsMatchs": [
-        {
-          "date": "2026-12-29T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Everton",
-          "exterieur": "Man City"
-        },
-        {
-          "date": "2027-01-03T16:30:00Z",
-          "competition": "Premier League",
-          "domicile": "Man City",
-          "exterieur": "Tottenham"
-        },
-        {
-          "date": "2027-01-06T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Leeds United",
-          "exterieur": "Man City"
         }
       ]
     },
@@ -26825,6 +26916,12 @@
           "date": "2027-01-11T00:00:00Z",
           "competition": "Primeira Liga",
           "domicile": "Famalicão",
+          "exterieur": "Vitória SC"
+        },
+        {
+          "date": "2027-01-18T20:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Arouca",
           "exterieur": "Vitória SC"
         }
       ]
@@ -30165,6 +30262,115 @@
           "competition": "Primeira Liga",
           "domicile": "Famalicão",
           "exterieur": "Vitória SC"
+        },
+        {
+          "date": "2027-01-18T18:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Famalicão",
+          "exterieur": "Estoril Praia"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "nom": "Man City",
+      "blason": "https://crests.football-data.org/65.png",
+      "competition": "Premier League",
+      "pays": "Angleterre",
+      "dernierMatch": "2026-12-26T20:00:00Z",
+      "detail": [
+        {
+          "date": "2026-11-07T17:30:00Z",
+          "adversaire": "Nottingham",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 3,
+          "score": "1-3",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-21T12:30:00Z",
+          "adversaire": "Fulham",
+          "domicile": true,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-11-29T16:30:00Z",
+          "adversaire": "Arsenal",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 2,
+          "score": "2-2",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-02T19:30:00Z",
+          "adversaire": "Leeds United",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 0,
+          "score": "2-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-05T20:00:00Z",
+          "adversaire": "Brentford",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-12T17:30:00Z",
+          "adversaire": "Chelsea",
+          "domicile": true,
+          "butsPour": 3,
+          "butsContre": 3,
+          "score": "3-3",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-19T15:00:00Z",
+          "adversaire": "Hull City",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-26T20:00:00Z",
+          "adversaire": "Newcastle",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        }
+      ],
+      "serie": 3,
+      "prochainsMatchs": [
+        {
+          "date": "2026-12-29T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Everton",
+          "exterieur": "Man City"
+        },
+        {
+          "date": "2027-01-03T16:30:00Z",
+          "competition": "Premier League",
+          "domicile": "Man City",
+          "exterieur": "Tottenham"
+        },
+        {
+          "date": "2027-01-06T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Leeds United",
+          "exterieur": "Man City"
         }
       ]
     },
@@ -35426,6 +35632,127 @@
       ]
     },
     {
+      "id": 65,
+      "nom": "Man City",
+      "blason": "https://crests.football-data.org/65.png",
+      "competition": "Premier League",
+      "pays": "Angleterre",
+      "dernierMatch": "2026-12-26T20:00:00Z",
+      "detail": [
+        {
+          "date": "2026-10-24T11:30:00Z",
+          "adversaire": "Aston Villa",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 2,
+          "score": "1-2",
+          "issue": "D"
+        },
+        {
+          "date": "2026-10-31T15:00:00Z",
+          "adversaire": "Brighton Hove",
+          "domicile": true,
+          "butsPour": 0,
+          "butsContre": 1,
+          "score": "0-1",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-07T17:30:00Z",
+          "adversaire": "Nottingham",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 3,
+          "score": "1-3",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-21T12:30:00Z",
+          "adversaire": "Fulham",
+          "domicile": true,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-11-29T16:30:00Z",
+          "adversaire": "Arsenal",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 2,
+          "score": "2-2",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-02T19:30:00Z",
+          "adversaire": "Leeds United",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 0,
+          "score": "2-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-05T20:00:00Z",
+          "adversaire": "Brentford",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-12T17:30:00Z",
+          "adversaire": "Chelsea",
+          "domicile": true,
+          "butsPour": 3,
+          "butsContre": 3,
+          "score": "3-3",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-19T15:00:00Z",
+          "adversaire": "Hull City",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-26T20:00:00Z",
+          "adversaire": "Newcastle",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        }
+      ],
+      "serie": 8,
+      "prochainsMatchs": [
+        {
+          "date": "2026-12-29T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Everton",
+          "exterieur": "Man City"
+        },
+        {
+          "date": "2027-01-03T16:30:00Z",
+          "competition": "Premier League",
+          "domicile": "Man City",
+          "exterieur": "Tottenham"
+        },
+        {
+          "date": "2027-01-06T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Leeds United",
+          "exterieur": "Man City"
+        }
+      ]
+    },
+    {
       "id": 340,
       "nom": "Southampton",
       "blason": "https://crests.football-data.org/340.png",
@@ -36129,127 +36456,6 @@
           "competition": "Bundesliga",
           "domicile": "Leverkusen",
           "exterieur": "Schalke"
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "nom": "Man City",
-      "blason": "https://crests.football-data.org/65.png",
-      "competition": "Premier League",
-      "pays": "Angleterre",
-      "dernierMatch": "2026-12-19T15:00:00Z",
-      "detail": [
-        {
-          "date": "2026-10-17T14:00:00Z",
-          "adversaire": "Ipswich Town",
-          "domicile": true,
-          "butsPour": 3,
-          "butsContre": 2,
-          "score": "3-2",
-          "issue": "V"
-        },
-        {
-          "date": "2026-10-24T11:30:00Z",
-          "adversaire": "Aston Villa",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 2,
-          "score": "1-2",
-          "issue": "D"
-        },
-        {
-          "date": "2026-10-31T15:00:00Z",
-          "adversaire": "Brighton Hove",
-          "domicile": true,
-          "butsPour": 0,
-          "butsContre": 1,
-          "score": "0-1",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-07T17:30:00Z",
-          "adversaire": "Nottingham",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 3,
-          "score": "1-3",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-21T12:30:00Z",
-          "adversaire": "Fulham",
-          "domicile": true,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-11-29T16:30:00Z",
-          "adversaire": "Arsenal",
-          "domicile": false,
-          "butsPour": 2,
-          "butsContre": 2,
-          "score": "2-2",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-02T19:30:00Z",
-          "adversaire": "Leeds United",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 0,
-          "score": "2-0",
-          "issue": "V"
-        },
-        {
-          "date": "2026-12-05T20:00:00Z",
-          "adversaire": "Brentford",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-12T17:30:00Z",
-          "adversaire": "Chelsea",
-          "domicile": true,
-          "butsPour": 3,
-          "butsContre": 3,
-          "score": "3-3",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "adversaire": "Hull City",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 1,
-          "score": "2-1",
-          "issue": "V"
-        }
-      ],
-      "serie": 7,
-      "prochainsMatchs": [
-        {
-          "date": "2026-12-29T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Everton",
-          "exterieur": "Man City"
-        },
-        {
-          "date": "2027-01-03T16:30:00Z",
-          "competition": "Premier League",
-          "domicile": "Man City",
-          "exterieur": "Tottenham"
-        },
-        {
-          "date": "2027-01-06T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Leeds United",
-          "exterieur": "Man City"
         }
       ]
     },
@@ -39577,6 +39783,12 @@
           "competition": "Primeira Liga",
           "domicile": "Arouca",
           "exterieur": "SL Benfica"
+        },
+        {
+          "date": "2027-01-18T20:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Arouca",
+          "exterieur": "Vitória SC"
         }
       ]
     },
@@ -40520,6 +40732,12 @@
           "competition": "Primeira Liga",
           "domicile": "Famalicão",
           "exterieur": "Vitória SC"
+        },
+        {
+          "date": "2027-01-18T18:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Famalicão",
+          "exterieur": "Estoril Praia"
         }
       ]
     },
@@ -41342,6 +41560,127 @@
           "competition": "Eredivisie",
           "domicile": "Telstar",
           "exterieur": "NEC"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "nom": "Newcastle",
+      "blason": "https://crests.football-data.org/67.png",
+      "competition": "Premier League",
+      "pays": "Angleterre",
+      "dernierMatch": "2026-12-26T20:00:00Z",
+      "detail": [
+        {
+          "date": "2026-10-25T14:00:00Z",
+          "adversaire": "Crystal Palace",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 0,
+          "score": "2-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-11-02T20:00:00Z",
+          "adversaire": "Everton",
+          "domicile": true,
+          "butsPour": 0,
+          "butsContre": 1,
+          "score": "0-1",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-07T15:00:00Z",
+          "adversaire": "Fulham",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-11-21T17:30:00Z",
+          "adversaire": "Arsenal",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 2,
+          "score": "2-2",
+          "issue": "N"
+        },
+        {
+          "date": "2026-11-29T14:05:00Z",
+          "adversaire": "Brighton Hove",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 0,
+          "score": "1-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-02T20:15:00Z",
+          "adversaire": "Man United",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-06T14:00:00Z",
+          "adversaire": "Sunderland",
+          "domicile": true,
+          "butsPour": 0,
+          "butsContre": 1,
+          "score": "0-1",
+          "issue": "D"
+        },
+        {
+          "date": "2026-12-12T15:00:00Z",
+          "adversaire": "Ipswich Town",
+          "domicile": false,
+          "butsPour": 3,
+          "butsContre": 0,
+          "score": "3-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-19T12:30:00Z",
+          "adversaire": "Brentford",
+          "domicile": false,
+          "butsPour": 4,
+          "butsContre": 1,
+          "score": "4-1",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-26T20:00:00Z",
+          "adversaire": "Man City",
+          "domicile": true,
+          "butsPour": 1,
+          "butsContre": 2,
+          "score": "1-2",
+          "issue": "D"
+        }
+      ],
+      "serie": 3,
+      "prochainsMatchs": [
+        {
+          "date": "2026-12-30T19:30:00Z",
+          "competition": "Premier League",
+          "domicile": "Newcastle",
+          "exterieur": "Nottingham"
+        },
+        {
+          "date": "2027-01-03T14:00:00Z",
+          "competition": "Premier League",
+          "domicile": "Chelsea",
+          "exterieur": "Newcastle"
+        },
+        {
+          "date": "2027-01-07T20:00:00Z",
+          "competition": "Premier League",
+          "domicile": "Man United",
+          "exterieur": "Newcastle"
         }
       ]
     },
@@ -48909,6 +49248,12 @@
           "competition": "Primeira Liga",
           "domicile": "Famalicão",
           "exterieur": "Vitória SC"
+        },
+        {
+          "date": "2027-01-18T18:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Famalicão",
+          "exterieur": "Estoril Praia"
         }
       ]
     },
@@ -49393,6 +49738,127 @@
           "competition": "Serie A",
           "domicile": "Como 1907",
           "exterieur": "Lazio"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "nom": "Man City",
+      "blason": "https://crests.football-data.org/65.png",
+      "competition": "Premier League",
+      "pays": "Angleterre",
+      "dernierMatch": "2026-12-26T20:00:00Z",
+      "detail": [
+        {
+          "date": "2026-10-24T11:30:00Z",
+          "adversaire": "Aston Villa",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 2,
+          "score": "1-2",
+          "issue": "D"
+        },
+        {
+          "date": "2026-10-31T15:00:00Z",
+          "adversaire": "Brighton Hove",
+          "domicile": true,
+          "butsPour": 0,
+          "butsContre": 1,
+          "score": "0-1",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-07T17:30:00Z",
+          "adversaire": "Nottingham",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 3,
+          "score": "1-3",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-21T12:30:00Z",
+          "adversaire": "Fulham",
+          "domicile": true,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-11-29T16:30:00Z",
+          "adversaire": "Arsenal",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 2,
+          "score": "2-2",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-02T19:30:00Z",
+          "adversaire": "Leeds United",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 0,
+          "score": "2-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-05T20:00:00Z",
+          "adversaire": "Brentford",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-12T17:30:00Z",
+          "adversaire": "Chelsea",
+          "domicile": true,
+          "butsPour": 3,
+          "butsContre": 3,
+          "score": "3-3",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-19T15:00:00Z",
+          "adversaire": "Hull City",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-26T20:00:00Z",
+          "adversaire": "Newcastle",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        }
+      ],
+      "serie": 4,
+      "prochainsMatchs": [
+        {
+          "date": "2026-12-29T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Everton",
+          "exterieur": "Man City"
+        },
+        {
+          "date": "2027-01-03T16:30:00Z",
+          "competition": "Premier League",
+          "domicile": "Man City",
+          "exterieur": "Tottenham"
+        },
+        {
+          "date": "2027-01-06T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Leeds United",
+          "exterieur": "Man City"
         }
       ]
     },
@@ -50209,6 +50675,12 @@
           "competition": "Primeira Liga",
           "domicile": "Arouca",
           "exterieur": "SL Benfica"
+        },
+        {
+          "date": "2027-01-18T20:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Arouca",
+          "exterieur": "Vitória SC"
         }
       ]
     },
@@ -51018,127 +51490,6 @@
           "competition": "Serie A",
           "domicile": "Inter",
           "exterieur": "Juventus"
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "nom": "Man City",
-      "blason": "https://crests.football-data.org/65.png",
-      "competition": "Premier League",
-      "pays": "Angleterre",
-      "dernierMatch": "2026-12-19T15:00:00Z",
-      "detail": [
-        {
-          "date": "2026-10-17T14:00:00Z",
-          "adversaire": "Ipswich Town",
-          "domicile": true,
-          "butsPour": 3,
-          "butsContre": 2,
-          "score": "3-2",
-          "issue": "V"
-        },
-        {
-          "date": "2026-10-24T11:30:00Z",
-          "adversaire": "Aston Villa",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 2,
-          "score": "1-2",
-          "issue": "D"
-        },
-        {
-          "date": "2026-10-31T15:00:00Z",
-          "adversaire": "Brighton Hove",
-          "domicile": true,
-          "butsPour": 0,
-          "butsContre": 1,
-          "score": "0-1",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-07T17:30:00Z",
-          "adversaire": "Nottingham",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 3,
-          "score": "1-3",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-21T12:30:00Z",
-          "adversaire": "Fulham",
-          "domicile": true,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-11-29T16:30:00Z",
-          "adversaire": "Arsenal",
-          "domicile": false,
-          "butsPour": 2,
-          "butsContre": 2,
-          "score": "2-2",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-02T19:30:00Z",
-          "adversaire": "Leeds United",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 0,
-          "score": "2-0",
-          "issue": "V"
-        },
-        {
-          "date": "2026-12-05T20:00:00Z",
-          "adversaire": "Brentford",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-12T17:30:00Z",
-          "adversaire": "Chelsea",
-          "domicile": true,
-          "butsPour": 3,
-          "butsContre": 3,
-          "score": "3-3",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "adversaire": "Hull City",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 1,
-          "score": "2-1",
-          "issue": "V"
-        }
-      ],
-      "serie": 3,
-      "prochainsMatchs": [
-        {
-          "date": "2026-12-29T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Everton",
-          "exterieur": "Man City"
-        },
-        {
-          "date": "2027-01-03T16:30:00Z",
-          "competition": "Premier League",
-          "domicile": "Man City",
-          "exterieur": "Tottenham"
-        },
-        {
-          "date": "2027-01-06T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Leeds United",
-          "exterieur": "Man City"
         }
       ]
     },
@@ -54160,6 +54511,109 @@
       ]
     },
     {
+      "id": 65,
+      "nom": "Man City",
+      "blason": "https://crests.football-data.org/65.png",
+      "competition": "Premier League",
+      "pays": "Angleterre",
+      "dernierMatch": "2026-12-26T20:00:00Z",
+      "detail": [
+        {
+          "date": "2026-11-07T17:30:00Z",
+          "adversaire": "Nottingham",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 3,
+          "score": "1-3",
+          "issue": "D"
+        },
+        {
+          "date": "2026-11-21T12:30:00Z",
+          "adversaire": "Fulham",
+          "domicile": true,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-11-29T16:30:00Z",
+          "adversaire": "Arsenal",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 2,
+          "score": "2-2",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-02T19:30:00Z",
+          "adversaire": "Leeds United",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 0,
+          "score": "2-0",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-05T20:00:00Z",
+          "adversaire": "Brentford",
+          "domicile": false,
+          "butsPour": 1,
+          "butsContre": 1,
+          "score": "1-1",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-12T17:30:00Z",
+          "adversaire": "Chelsea",
+          "domicile": true,
+          "butsPour": 3,
+          "butsContre": 3,
+          "score": "3-3",
+          "issue": "N"
+        },
+        {
+          "date": "2026-12-19T15:00:00Z",
+          "adversaire": "Hull City",
+          "domicile": true,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        },
+        {
+          "date": "2026-12-26T20:00:00Z",
+          "adversaire": "Newcastle",
+          "domicile": false,
+          "butsPour": 2,
+          "butsContre": 1,
+          "score": "2-1",
+          "issue": "V"
+        }
+      ],
+      "serie": 4,
+      "prochainsMatchs": [
+        {
+          "date": "2026-12-29T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Everton",
+          "exterieur": "Man City"
+        },
+        {
+          "date": "2027-01-03T16:30:00Z",
+          "competition": "Premier League",
+          "domicile": "Man City",
+          "exterieur": "Tottenham"
+        },
+        {
+          "date": "2027-01-06T20:15:00Z",
+          "competition": "Premier League",
+          "domicile": "Leeds United",
+          "exterieur": "Man City"
+        }
+      ]
+    },
+    {
       "id": 66,
       "nom": "Man United",
       "blason": "https://crests.football-data.org/66.png",
@@ -54562,6 +55016,12 @@
           "competition": "Primeira Liga",
           "domicile": "Arouca",
           "exterieur": "SL Benfica"
+        },
+        {
+          "date": "2027-01-18T20:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Arouca",
+          "exterieur": "Vitória SC"
         }
       ]
     },
@@ -54865,6 +55325,12 @@
           "competition": "Primeira Liga",
           "domicile": "Famalicão",
           "exterieur": "Vitória SC"
+        },
+        {
+          "date": "2027-01-18T18:45:00Z",
+          "competition": "Primeira Liga",
+          "domicile": "Famalicão",
+          "exterieur": "Estoril Praia"
         }
       ]
     },
@@ -55277,109 +55743,6 @@
           "competition": "Serie A",
           "domicile": "Inter",
           "exterieur": "Juventus"
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "nom": "Man City",
-      "blason": "https://crests.football-data.org/65.png",
-      "competition": "Premier League",
-      "pays": "Angleterre",
-      "dernierMatch": "2026-12-19T15:00:00Z",
-      "detail": [
-        {
-          "date": "2026-10-31T15:00:00Z",
-          "adversaire": "Brighton Hove",
-          "domicile": true,
-          "butsPour": 0,
-          "butsContre": 1,
-          "score": "0-1",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-07T17:30:00Z",
-          "adversaire": "Nottingham",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 3,
-          "score": "1-3",
-          "issue": "D"
-        },
-        {
-          "date": "2026-11-21T12:30:00Z",
-          "adversaire": "Fulham",
-          "domicile": true,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-11-29T16:30:00Z",
-          "adversaire": "Arsenal",
-          "domicile": false,
-          "butsPour": 2,
-          "butsContre": 2,
-          "score": "2-2",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-02T19:30:00Z",
-          "adversaire": "Leeds United",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 0,
-          "score": "2-0",
-          "issue": "V"
-        },
-        {
-          "date": "2026-12-05T20:00:00Z",
-          "adversaire": "Brentford",
-          "domicile": false,
-          "butsPour": 1,
-          "butsContre": 1,
-          "score": "1-1",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-12T17:30:00Z",
-          "adversaire": "Chelsea",
-          "domicile": true,
-          "butsPour": 3,
-          "butsContre": 3,
-          "score": "3-3",
-          "issue": "N"
-        },
-        {
-          "date": "2026-12-19T15:00:00Z",
-          "adversaire": "Hull City",
-          "domicile": true,
-          "butsPour": 2,
-          "butsContre": 1,
-          "score": "2-1",
-          "issue": "V"
-        }
-      ],
-      "serie": 3,
-      "prochainsMatchs": [
-        {
-          "date": "2026-12-29T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Everton",
-          "exterieur": "Man City"
-        },
-        {
-          "date": "2027-01-03T16:30:00Z",
-          "competition": "Premier League",
-          "domicile": "Man City",
-          "exterieur": "Tottenham"
-        },
-        {
-          "date": "2027-01-06T20:15:00Z",
-          "competition": "Premier League",
-          "domicile": "Leeds United",
-          "exterieur": "Man City"
         }
       ]
     },
